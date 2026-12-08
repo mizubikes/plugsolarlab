@@ -8,8 +8,7 @@ buildFuture = false
 pagination.pagerSize = 12
 
 [services.googleAnalytics]
-  # Replace with the PlugSolarLab GA4 property ID once created
-  id = ""
+  id = "G-7R765NBP20"
 
 [markup.goldmark.renderer]
   unsafe = true

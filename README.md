@@ -49,6 +49,6 @@ Repo secrets needed: `ANTHROPIC_API_KEY`, `PIXABAY_API_KEY` (Settings → Secret
 
 ## To do before launch
 
-- Set the GA4 ID in `hugo.toml` (`services.googleAnalytics.id`).
+- GA4: property "plugsolarlab.com" in the MizuMakes Analytics account, ID G-7R765NBP20 (set in `hugo.toml`).
 - Connect the repo in Netlify and point plugsolarlab.com DNS at it.
 - Add the site to Google Search Console and submit `/sitemap.xml`.
