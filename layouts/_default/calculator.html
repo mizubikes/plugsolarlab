@@ -1,0 +1,96 @@
+{{- define "main" }}
+{{- $r := hugo.Data.rates -}}
+<article class="post-single">
+  <header class="post-header">
+    {{ partial "breadcrumbs.html" . }}
+    <h1 class="post-title">{{ .Title }}</h1>
+    {{- with .Description }}<div class="post-description">{{ . }}</div>{{ end }}
+  </header>
+
+  <form id="pc-form" class="pc-form" autocomplete="off">
+    <label>ZIP code<input id="pc-zip" inputmode="numeric" pattern="\d{5}" maxlength="5" placeholder="92630" required></label>
+    <label>Panel watts (DC)<input id="pc-watts" type="number" min="100" max="2400" step="10" value="800"></label>
+    <label>How it's mounted
+      <select id="pc-mount">
+        <option value="30">Ground or flat stand (30° tilt)</option>
+        <option value="60">Angled wall or railing (60°)</option>
+        <option value="90">Hanging flat on a balcony railing (90°)</option>
+        <option value="10">Nearly flat on a roof or deck (10°)</option>
+      </select>
+    </label>
+    <label>Facing
+      <select id="pc-az">
+        <option value="180">South</option>
+        <option value="135">Southeast</option>
+        <option value="225">Southwest</option>
+        <option value="90">East</option>
+        <option value="270">West</option>
+      </select>
+    </label>
+    <label>Kit price ($)<input id="pc-price" type="number" min="0" step="10" value="1000"></label>
+    <label>Electric rate (¢/kWh)<input id="pc-rate" type="number" min="1" step="0.01" placeholder="auto from your state"></label>
+    <label class="pc-check"><input id="pc-self" type="number" min="0" max="100" step="5" value="90"> % of the power you use yourself</label>
+    <button type="submit" class="pc-go">Calculate</button>
+  </form>
+
+  <div id="pc-out" class="pc-out" hidden>
+    <div class="pc-cards">
+      <div class="pc-card"><span id="pc-kwh">—</span><small>kWh per year</small></div>
+      <div class="pc-card"><span id="pc-save">—</span><small>saved per year</small></div>
+      <div class="pc-card pc-hl"><span id="pc-pay">—</span><small>payback</small></div>
+    </div>
+    <p id="pc-where" class="pc-where"></p>
+    <div class="pc-bars" id="pc-bars"></div>
+    <p id="pc-law" class="pc-law"></p>
+  </div>
+  <p id="pc-err" class="pc-err" hidden></p>
+
+  <div class="post-content">{{ .Content }}</div>
+</article>
+<script>
+(function(){
+  var RATES={{ $r.rates | jsonify | safeJS }};
+  var LAWS={{ hugo.Data.states.states | jsonify | safeJS }};
+  var $=function(i){return document.getElementById(i)};
+  var M=['J','F','M','A','M','J','J','A','S','O','N','D'];
+  function money(n){return '$'+Math.round(n).toLocaleString()}
+  function lawText(st){
+    var s=LAWS.filter(function(x){return x.code===st})[0]; if(!s) return '';
+    var now=Date.now();
+    if(s.status==='enacted'){
+      if(s.effective && Date.parse(s.effective)<=now) return '✅ Plug-in solar is legal in '+s.name+' ('+s.bill+').';
+      return '🟢 '+s.name+' signed a plug-in solar law ('+s.bill+') that takes effect '+new Date(s.effective+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})+'.';
+    }
+    if(s.status==='awaiting') return '🟡 '+s.name+' passed a plug-in solar bill that is waiting on a signature.';
+    if(s.status==='active') return '🔵 '+s.name+' has a plug-in solar bill moving this session.';
+    if(s.status==='deferred') return '⚪ '+s.name+' introduced a plug-in solar bill that is expected back in 2027.';
+    return '⚪ '+s.name+' has no plug-in solar law yet, so check with your utility before plugging in.';
+  }
+  $('pc-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var zip=$('pc-zip').value.trim(), w=+$('pc-watts').value, tilt=$('pc-mount').value, az=$('pc-az').value;
+    $('pc-err').hidden=true; $('pc-out').hidden=true;
+    var btn=document.querySelector('.pc-go'); btn.disabled=true; btn.textContent='Calculating…';
+    fetch('/api/pvwatts?zip='+zip+'&watts='+w+'&tilt='+tilt+'&azimuth='+az)
+      .then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d}})})
+      .then(function(res){
+        btn.disabled=false; btn.textContent='Calculate';
+        if(!res.ok){ $('pc-err').textContent=res.d.error||'Something went wrong.'; $('pc-err').hidden=false; return; }
+        var d=res.d, rate=+$('pc-rate').value || RATES[d.state] || 16.5;
+        if(!$('pc-rate').value) $('pc-rate').placeholder=rate+' (state average)';
+        var self=Math.min(100,Math.max(0,+$('pc-self').value))/100;
+        var kwh=d.ac_annual, save=kwh*self*rate/100, price=+$('pc-price').value;
+        $('pc-kwh').textContent=Math.round(kwh).toLocaleString();
+        $('pc-save').textContent=money(save);
+        $('pc-pay').textContent= save>0 ? (price/save).toFixed(1)+' yrs' : '—';
+        $('pc-where').textContent=d.city+', '+d.state+' · '+w+' W facing '+$('pc-az').selectedOptions[0].text.toLowerCase()+' at '+tilt+'° · '+rate+'¢/kWh'+($('pc-rate').value?'':' (EIA {{ $r.month }} state average)');
+        var max=Math.max.apply(null,d.ac_monthly);
+        $('pc-bars').innerHTML=d.ac_monthly.map(function(v,i){return '<div class="pc-bar"><i style="height:'+(v/max*100)+'%" title="'+Math.round(v)+' kWh"></i><b>'+M[i]+'</b></div>'}).join('');
+        $('pc-law').textContent=lawText(d.state);
+        $('pc-out').hidden=false;
+      })
+      .catch(function(){btn.disabled=false; btn.textContent='Calculate'; $('pc-err').textContent='Network error. Try again.'; $('pc-err').hidden=false;});
+  });
+})();
+</script>
+{{- end }}

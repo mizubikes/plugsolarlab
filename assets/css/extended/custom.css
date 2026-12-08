@@ -40,3 +40,25 @@
 .ms-st-active { background: #e0f2fe; color: #075985; }
 .ms-st-deferred { background: #f1f5f9; color: #475569; }
 .ms-st-none { background: #f8fafc; color: #94a3b8; }
+
+/* Payback calculator */
+.pc-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.8rem 1rem; margin: 1.2rem 0; padding: 1.2rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--entry); }
+.pc-form label { display: flex; flex-direction: column; font-size: 0.85rem; font-weight: 600; gap: 0.3rem; }
+.pc-form input, .pc-form select { padding: 0.5rem 0.6rem; border: 1px solid var(--border); border-radius: 6px; background: var(--theme); color: var(--primary); font-size: 1rem; font-weight: 400; }
+.pc-form .pc-check { flex-direction: row; align-items: center; gap: 0.5rem; font-weight: 400; }
+.pc-form .pc-check input { width: 5rem; }
+.pc-go { grid-column: 1 / -1; background: var(--ms-accent); color: #14213d; font-weight: 700; padding: 0.7rem; border-radius: 6px; font-size: 1rem; cursor: pointer; }
+.pc-go:disabled { opacity: 0.6; }
+.pc-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem; }
+.pc-card { border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; text-align: center; background: var(--entry); }
+.pc-card span { display: block; font-size: 1.7rem; font-weight: 800; }
+.pc-card small { color: var(--secondary); }
+.pc-hl { border-color: var(--ms-accent); }
+.pc-where, .pc-law { font-size: 0.9rem; color: var(--secondary); margin: 0.8rem 0; }
+.pc-law { color: var(--primary); }
+.pc-bars { display: flex; align-items: flex-end; gap: 4px; height: 120px; margin: 0.5rem 0; }
+.pc-bar { flex: 1; display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; }
+.pc-bar i { display: block; width: 100%; background: var(--ms-accent); border-radius: 3px 3px 0 0; }
+.pc-bar b { font-size: 0.7rem; color: var(--secondary); font-weight: 400; }
+.pc-err { color: var(--ms-warn); font-weight: 600; }
+@media (max-width: 520px) { .pc-card span { font-size: 1.2rem; } }

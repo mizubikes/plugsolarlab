@@ -98,6 +98,11 @@ pagination.pagerSize = 12
   #   url = "/categories/reviews/"
   #   weight = 50
   [[menu.main]]
+    identifier = "calculator"
+    name = "Calculator"
+    url = "/plug-in-solar-calculator/"
+    weight = 30
+  [[menu.main]]
     identifier = "search"
     name = "Search"
     url = "/search/"
