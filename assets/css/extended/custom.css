@@ -79,3 +79,4 @@
 .post-content a.kp-btn { margin-top: 0.3rem; padding: 0.35rem 0.8rem; font-size: 0.85rem; }
 .kp-foot { font-size: 0.8rem; color: var(--secondary); }
 @media (max-width: 560px) { .kp-row { flex-direction: column; align-items: flex-start; } .kp-buy { text-align: left; } }
+.ms-footer-note { margin-top: 0.3rem; font-size: 0.75rem; }
