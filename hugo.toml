@@ -1,6 +1,6 @@
-baseURL = "https://mizupower.com/"
+baseURL = "https://plugsolarlab.com/"
 languageCode = "en-us"
-title = "MizuPower"
+title = "PlugSolarLab"
 theme = "PaperMod"
 enableRobotsTXT = true
 buildDrafts = false
@@ -8,7 +8,7 @@ buildFuture = false
 pagination.pagerSize = 12
 
 [services.googleAnalytics]
-  # Replace with the MizuPower GA4 property ID once created
+  # Replace with the PlugSolarLab GA4 property ID once created
   id = ""
 
 [markup.goldmark.renderer]
@@ -26,7 +26,7 @@ pagination.pagerSize = 12
 
 [params]
   env = "production"
-  description = "Hands-on, engineering-first testing of plug-in balcony solar, home batteries and portable power stations: real output data, state laws and payback math."
+  description = "Data-driven guides to plug-in balcony solar: modeled output by ZIP code, payback math, UL 3700 certification checks and state-by-state laws."
   author = "Jared Shimizu"
   defaultTheme = "auto"
   ShowReadingTime = true
@@ -42,8 +42,8 @@ pagination.pagerSize = 12
   mainSections = ["posts"]
 
   [params.homeInfoParams]
-    Title = "Plug-in solar, tested."
-    Content = "Real-world output numbers, UL 3700 certification checks, state-by-state rules and payback math for balcony solar kits, home batteries and power stations. Measured in Southern California, not copied from a spec sheet."
+    Title = "Plug-in solar, by the numbers."
+    Content = "Modeled output for your ZIP code, real payback math against your utility rate, UL 3700 certification checks and state-by-state rules for balcony solar kits. Built by an engineer, with sources you can check."
 
   [[params.socialIcons]]
     name = "email"

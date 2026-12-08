@@ -1,4 +1,4 @@
-/* MizuPower brand: solar amber accent */
+/* PlugSolarLab brand: solar amber accent */
 :root { --ms-accent: #f5a524; --ms-accent-dark: #c47f0a; --ms-ok: #16a34a; --ms-warn: #dc2626; --ms-pend: #64748b; }
 
 .post-content a, .home-info .entry-content a { color: var(--ms-accent-dark); box-shadow: 0 1px 0 var(--ms-accent-dark); }

@@ -1,13 +1,13 @@
-# mizupower.com
+# plugsolarlab.com
 
 Plug-in (balcony) solar, home battery and power station testing site.
 
-**Stack:** Hugo 0.159.1 (extended) · PaperMod (git submodule) · Netlify (config in `netlify.toml`) · GitHub `mizubikes/mizupower`
+**Stack:** Hugo 0.159.1 (extended) · PaperMod (git submodule) · Netlify (config in `netlify.toml`) · GitHub `mizubikes/plugsolarlab`
 
 ## Local dev (PowerShell)
 
 ```powershell
-cd C:\Users\jshim\Documents\Sites\mizupower
+cd C:\Users\jshim\Documents\Sites\plugsolarlab
 git submodule update --init --recursive
 hugo server
 ```
@@ -15,7 +15,7 @@ hugo server
 ## New post
 
 ```powershell
-cd C:\Users\jshim\Documents\Sites\mizupower
+cd C:\Users\jshim\Documents\Sites\plugsolarlab
 hugo new posts/my-post-slug.md
 ```
 
@@ -32,5 +32,5 @@ hugo new posts/my-post-slug.md
 ## To do before launch
 
 - Set the GA4 ID in `hugo.toml` (`services.googleAnalytics.id`).
-- Connect the repo in Netlify and point mizupower.com DNS at it.
+- Connect the repo in Netlify and point plugsolarlab.com DNS at it.
 - Add the site to Google Search Console and submit `/sitemap.xml`.
