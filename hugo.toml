@@ -43,7 +43,7 @@ pagination.pagerSize = 12
 
   [params.homeInfoParams]
     Title = "Plug-in solar, by the numbers."
-    Content = "Modeled output for your ZIP code, real payback math against your utility rate, UL 3700 certification checks and state-by-state rules for balcony solar kits. Built by an engineer, with sources you can check."
+    Content = "Modeled output for your ZIP code, real payback math against your utility rate, UL 3700 certification checks and state-by-state rules for balcony solar kits. Built by an engineer, with sources you can check.<br><br>**[Is it legal in your state? →](/plug-in-solar-laws-by-state/)** · **[What would it save you? →](/plug-in-solar-calculator/)** · **[Today's kit prices →](/prices/)**"
 
   [[params.socialIcons]]
     name = "email"
