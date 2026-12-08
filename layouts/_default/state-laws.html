@@ -1,0 +1,74 @@
+{{- define "main" }}
+{{- $d := hugo.Data.states -}}
+{{- $labels := dict "legal" "Legal now" "signed" "Signed, starts soon" "awaiting" "Awaiting signature" "active" "Bill in progress" "deferred" "Back in 2027" "none" "No bill yet" -}}
+{{- $order := slice "legal" "signed" "awaiting" "active" "deferred" "none" -}}
+{{- $rows := slice -}}
+{{- range sort $d.states "name" -}}
+  {{- $st := .status -}}
+  {{- if eq $st "enacted" -}}
+    {{- $st = cond (and .effective (le (time .effective).Unix now.Unix)) "legal" "signed" -}}
+  {{- end -}}
+  {{- $rows = $rows | append (merge . (dict "st" $st)) -}}
+{{- end -}}
+<article class="post-single">
+  <header class="post-header">
+    {{ partial "breadcrumbs.html" . }}
+    <h1 class="post-title entry-hint-parent">{{ .Title }}</h1>
+    {{- with .Description }}<div class="post-description">{{ . }}</div>{{ end }}
+    <div class="post-meta">Last checked {{ time.Format "January 2, 2006" $d.updated }}</div>
+  </header>
+
+  <div class="ms-law-summary">
+    {{- range $order }}
+      {{- $s := . -}}
+      {{- $n := len (where $rows "st" $s) -}}
+      <button class="ms-law-chip ms-st-{{ $s }}" data-filter="{{ $s }}"><strong>{{ $n }}</strong> {{ index $labels $s }}</button>
+    {{- end }}
+    <button class="ms-law-chip ms-law-all is-on" data-filter="all">Show all</button>
+  </div>
+
+  <div class="ms-law-search"><input id="ms-law-q" type="search" placeholder="Find your state" aria-label="Find your state"></div>
+
+  <div class="post-content">
+    {{ .Content }}
+    <div class="ms-law-table-wrap">
+    <table class="ms-law-table">
+      <thead><tr><th>State</th><th>Status</th><th>Bill</th><th>Effective</th><th>Cap</th></tr></thead>
+      <tbody>
+      {{- range $rows }}
+        <tr class="ms-law-row" data-status="{{ .st }}" data-name="{{ lower .name }} {{ lower .code }}">
+          <td><strong>{{ .name }}</strong></td>
+          <td><span class="ms-law-badge ms-st-{{ .st }}">{{ index $labels .st }}</span></td>
+          <td>{{ .bill | default "—" }}</td>
+          <td>{{ with .effective }}{{ time.Format "Jan 2, 2006" . }}{{ else }}—{{ end }}</td>
+          <td>{{ with .watts }}{{ lang.FormatNumber 0 . }} W{{ else }}—{{ end }}</td>
+        </tr>
+        {{- with .note }}
+        <tr class="ms-law-note"><td colspan="5">{{ . }}</td></tr>
+        {{- end }}
+      {{- end }}
+      </tbody>
+    </table>
+    </div>
+  </div>
+</article>
+<script>
+(function(){
+  var rows=[].slice.call(document.querySelectorAll('.ms-law-row'));
+  var chips=[].slice.call(document.querySelectorAll('.ms-law-chip'));
+  var q=document.getElementById('ms-law-q'); var filter='all';
+  function apply(){
+    var t=(q.value||'').trim().toLowerCase();
+    rows.forEach(function(r){
+      var show=(filter==='all'||r.dataset.status===filter)&&(!t||r.dataset.name.indexOf(t)>-1);
+      r.style.display=show?'':'none';
+      var n=r.nextElementSibling; if(n&&n.classList.contains('ms-law-note')) n.style.display=show?'':'none';
+    });
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){
+    filter=c.dataset.filter; chips.forEach(function(x){x.classList.toggle('is-on',x===c)}); apply();
+  })});
+  q.addEventListener('input',apply);
+})();
+</script>
+{{- end }}

@@ -87,11 +87,11 @@ pagination.pagerSize = 12
   #   name = "Power Stations"
   #   url = "/categories/power-stations/"
   #   weight = 30
-  # [[menu.main]]
-  #   identifier = "state-laws"
-  #   name = "State Laws"
-  #   url = "/categories/state-laws/"
-  #   weight = 40
+  [[menu.main]]
+    identifier = "state-laws"
+    name = "State Laws"
+    url = "/plug-in-solar-laws-by-state/"
+    weight = 40
   # [[menu.main]]
   #   identifier = "reviews"
   #   name = "Reviews"

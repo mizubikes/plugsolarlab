@@ -1,0 +1,61 @@
+# Plug-in (balcony) solar law status by state.
+# status: legal | signed | awaiting | active | deferred | none
+#   enacted  = law signed; shown as "Legal now" or "Signed, starts soon" based on the effective date
+#   awaiting = passed legislature, waiting on governor
+#   active   = bill moving in the current session
+#   deferred = bill introduced, expected back in 2027
+#   none     = no bill yet
+# Sources: brightsaver.org/state-tracker, canarymedia.com balcony solar tracker, state press releases.
+updated: "2026-12-08"
+states:
+  - {code: AL, name: Alabama, status: none}
+  - {code: AK, name: Alaska, status: deferred, bill: "HB 257"}
+  - {code: AZ, name: Arizona, status: deferred, bill: "SB 1606"}
+  - {code: AR, name: Arkansas, status: none}
+  - {code: CA, name: California, status: enacted, bill: "SB 868", signed: "2026-09-30", effective: "2027-01-01", watts: 1200, note: "Requires UL 3700 or equivalent certification. Replaces interconnection with a free online utility registration form. Law sunsets Jan 1, 2030 unless extended."}
+  - {code: CO, name: Colorado, status: enacted, bill: "HB26-1007", signed: "2026-05-07", effective: "2026-08-12", watts: 1920, note: "Highest wattage cap of any state so far. Some outlets report a Jan 1, 2027 effective date; check the bill text before buying."}
+  - {code: CT, name: Connecticut, status: enacted, bill: "HB 5340 (Public Act 26-127)", signed: "2026-06-04", effective: "2026-10-01", note: "Plug-in solar language was included in a broader 2026 solar bill."}
+  - {code: DE, name: Delaware, status: deferred, bill: "SB 270"}
+  - {code: FL, name: Florida, status: none}
+  - {code: GA, name: Georgia, status: deferred, bill: "HB 1304"}
+  - {code: HI, name: Hawaii, status: deferred, bill: "SB 2902"}
+  - {code: ID, name: Idaho, status: deferred, bill: "HB 612"}
+  - {code: IL, name: Illinois, status: deferred, bill: "SB 3104"}
+  - {code: IN, name: Indiana, status: deferred, bill: "SB 74 / HB 1084"}
+  - {code: IA, name: Iowa, status: deferred, bill: "HF 2046"}
+  - {code: KS, name: Kansas, status: none}
+  - {code: KY, name: Kentucky, status: none}
+  - {code: LA, name: Louisiana, status: none}
+  - {code: ME, name: Maine, status: enacted, bill: "LD 1730", signed: "2026-04-06", effective: "2026-07-15", watts: 1200}
+  - {code: MD, name: Maryland, status: enacted, bill: "HB 1532", signed: "2026-05-12", effective: "2026-07-01", watts: 1200}
+  - {code: MA, name: Massachusetts, status: active, bill: "H5175", note: "Plug-in solar provision is part of a larger energy bill."}
+  - {code: MI, name: Michigan, status: active, bill: "HB 5764"}
+  - {code: MN, name: Minnesota, status: deferred, bill: "SF 4504"}
+  - {code: MS, name: Mississippi, status: none}
+  - {code: MO, name: Missouri, status: deferred, bill: "HB 2528 / HB 2444"}
+  - {code: MT, name: Montana, status: none}
+  - {code: NE, name: Nebraska, status: none}
+  - {code: NV, name: Nevada, status: none}
+  - {code: NH, name: New Hampshire, status: enacted, bill: "SB 540", signed: "2026-07-02", effective: "2027-01-01"}
+  - {code: NJ, name: New Jersey, status: enacted, bill: "S2368 / A4836 (Garden State Balcony Solar Act)", signed: "2026-09-01", effective: "2027-03-01", watts: 1200, note: "Bars municipalities and landlords from blocking portable solar, with protections for renters and HOA members."}
+  - {code: NM, name: New Mexico, status: deferred, bill: "SB 157"}
+  - {code: NY, name: New York, status: awaiting, bill: "SUNNY Act (A.9111C / S.8512C)", watts: 1200, note: "Passed the Legislature in May 2026; waiting on Gov. Hochul. Would take effect immediately if signed. No landlord or HOA protections."}
+  - {code: NC, name: North Carolina, status: active, bill: "HB 1129 / SB 957"}
+  - {code: ND, name: North Dakota, status: none}
+  - {code: OH, name: Ohio, status: active, bill: "HB 755"}
+  - {code: OK, name: Oklahoma, status: deferred, bill: "HB 4060"}
+  - {code: OR, name: Oregon, status: deferred, bill: "HB 4080"}
+  - {code: PA, name: Pennsylvania, status: active, bill: "HB 1971"}
+  - {code: RI, name: Rhode Island, status: deferred, bill: "HB 7269"}
+  - {code: SC, name: South Carolina, status: deferred, bill: "HB 4579"}
+  - {code: SD, name: South Dakota, status: none}
+  - {code: TN, name: Tennessee, status: none}
+  - {code: TX, name: Texas, status: none}
+  - {code: UT, name: Utah, status: enacted, bill: "HB 340", signed: "2025-03-25", effective: "2025-05-07", watts: 1200, note: "First state to legalize plug-in solar. No interconnection agreement needed for certified systems under the cap."}
+  - {code: VT, name: Vermont, status: enacted, bill: "S 202", signed: "2026-06-16", effective: "2026-07-01", watts: 1200, note: "Utilities can't charge extra fees or require prior approval."}
+  - {code: VA, name: Virginia, status: enacted, bill: "HB 395", signed: "2026-04-22", effective: "2027-01-01", watts: 1200}
+  - {code: WA, name: Washington, status: deferred, bill: "SB 6050"}
+  - {code: WV, name: West Virginia, status: none}
+  - {code: WI, name: Wisconsin, status: none}
+  - {code: WY, name: Wyoming, status: deferred, bill: "HB 146"}
+  - {code: DC, name: Washington D.C., status: awaiting, bill: "B26-0602", note: "Passed the Council; awaiting the Mayor's signature."}

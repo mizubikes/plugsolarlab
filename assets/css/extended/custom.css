@@ -23,3 +23,20 @@
 
 .ms-footer-links { text-align: center; font-size: 0.8rem; padding-bottom: 1rem; color: var(--secondary); }
 .ms-footer-links a { color: var(--secondary); }
+
+/* State law tracker */
+.ms-law-summary { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; }
+.ms-law-chip { border: 1px solid var(--border); background: var(--entry); color: var(--primary); border-radius: 999px; padding: 0.35rem 0.8rem; font-size: 0.85rem; cursor: pointer; }
+.ms-law-chip.is-on { outline: 2px solid var(--ms-accent); }
+.ms-law-search input { width: 100%; padding: 0.55rem 0.8rem; border: 1px solid var(--border); border-radius: 6px; background: var(--entry); color: var(--primary); margin-bottom: 1rem; }
+.ms-law-table-wrap { overflow-x: auto; }
+.ms-law-table { width: 100%; font-size: 0.9rem; }
+.ms-law-table th { text-align: left; }
+.ms-law-note td { font-size: 0.82rem; color: var(--secondary); padding-top: 0; border-top: none; }
+.ms-law-badge { display: inline-block; font-size: 0.75rem; font-weight: 600; padding: 0.1rem 0.5rem; border-radius: 999px; white-space: nowrap; }
+.ms-st-legal { background: #dcfce7; color: #166534; }
+.ms-st-signed { background: #d1fae5; color: #065f46; }
+.ms-st-awaiting { background: #fef3c7; color: #92400e; }
+.ms-st-active { background: #e0f2fe; color: #075985; }
+.ms-st-deferred { background: #f1f5f9; color: #475569; }
+.ms-st-none { background: #f8fafc; color: #94a3b8; }
