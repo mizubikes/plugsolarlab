@@ -2,5 +2,5 @@
 title: "Search"
 layout: "search"
 summary: "search"
-placeholder: "Search MizuSolar"
+placeholder: "Search MizuPower"
 ---

@@ -1,6 +1,6 @@
-baseURL = "https://mizusolar.com/"
+baseURL = "https://mizupower.com/"
 languageCode = "en-us"
-title = "MizuSolar"
+title = "MizuPower"
 theme = "PaperMod"
 enableRobotsTXT = true
 buildDrafts = false
@@ -8,7 +8,7 @@ buildFuture = false
 pagination.pagerSize = 12
 
 [services.googleAnalytics]
-  # Replace with the MizuSolar GA4 property ID once created
+  # Replace with the MizuPower GA4 property ID once created
   id = ""
 
 [markup.goldmark.renderer]
