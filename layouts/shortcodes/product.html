@@ -1,0 +1,20 @@
+{{- /*
+  Affiliate product box.
+  {{< product name="Anker SOLIX Solarbank" url="https://..." price="$999" ul3700="yes" watts="800 W" note="Short honest take." >}}
+  ul3700: yes | no | pending
+*/ -}}
+{{- $ul := .Get "ul3700" | default "" -}}
+<div class="ms-product">
+  <div class="ms-product-head">
+    <span class="ms-product-name">{{ .Get "name" }}</span>
+    {{- with .Get "price" }}<span class="ms-product-price">{{ . }}</span>{{ end }}
+  </div>
+  <div class="ms-product-specs">
+    {{- with .Get "watts" }}<span>Output: {{ . }}</span>{{ end }}
+    {{- if eq $ul "yes" }}<span class="ms-badge ms-ok">UL 3700 listed</span>
+    {{- else if eq $ul "no" }}<span class="ms-badge ms-warn">Not UL 3700 listed</span>
+    {{- else if eq $ul "pending" }}<span class="ms-badge ms-pend">UL 3700 pending</span>{{ end }}
+  </div>
+  {{- with .Get "note" }}<p class="ms-product-note">{{ . | markdownify }}</p>{{ end }}
+  {{- with .Get "url" }}<a class="ms-product-btn" href="{{ . }}" rel="sponsored nofollow noopener" target="_blank">Check price</a>{{ end }}
+</div>

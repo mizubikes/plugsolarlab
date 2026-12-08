@@ -1,0 +1,25 @@
+/* MizuSolar brand: solar amber accent */
+:root { --ms-accent: #f5a524; --ms-accent-dark: #c47f0a; --ms-ok: #16a34a; --ms-warn: #dc2626; --ms-pend: #64748b; }
+
+.post-content a, .home-info .entry-content a { color: var(--ms-accent-dark); box-shadow: 0 1px 0 var(--ms-accent-dark); }
+.dark .post-content a, .dark .home-info .entry-content a { color: var(--ms-accent); box-shadow: 0 1px 0 var(--ms-accent); }
+.logo a { color: var(--primary); display: inline-block; }
+.logo a::first-letter { color: var(--ms-accent); }
+#menu a:hover, #menu .active { border-bottom: 2px solid var(--ms-accent); }
+
+.ms-disclosure { font-size: 0.85rem; color: var(--secondary); border-left: 3px solid var(--ms-accent); padding: 0.4rem 0.8rem; margin: 0 0 1.5rem; }
+
+.ms-product { border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1.5rem 0; background: var(--entry); }
+.ms-product-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+.ms-product-name { font-weight: 700; font-size: 1.1rem; }
+.ms-product-price { font-weight: 600; color: var(--ms-accent-dark); }
+.dark .ms-product-price { color: var(--ms-accent); }
+.ms-product-specs { display: flex; gap: 0.6rem; flex-wrap: wrap; margin: 0.5rem 0; font-size: 0.9rem; color: var(--secondary); align-items: center; }
+.ms-badge { font-size: 0.75rem; font-weight: 600; padding: 0.15rem 0.5rem; border-radius: 999px; color: #fff; }
+.ms-ok { background: var(--ms-ok); } .ms-warn { background: var(--ms-warn); } .ms-pend { background: var(--ms-pend); }
+.ms-product-note { margin: 0.5rem 0 0.8rem; font-size: 0.95rem; }
+.post-content a.ms-product-btn { display: inline-block; background: var(--ms-accent); color: #14213d; font-weight: 700; padding: 0.5rem 1.1rem; border-radius: 6px; box-shadow: none; }
+.post-content a.ms-product-btn:hover { background: var(--ms-accent-dark); color: #fff; }
+
+.ms-footer-links { text-align: center; font-size: 0.8rem; padding-bottom: 1rem; color: var(--secondary); }
+.ms-footer-links a { color: var(--secondary); }

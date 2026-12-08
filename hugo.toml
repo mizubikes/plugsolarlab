@@ -1,0 +1,109 @@
+baseURL = "https://mizusolar.com/"
+languageCode = "en-us"
+title = "MizuSolar"
+theme = "PaperMod"
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+pagination.pagerSize = 12
+
+[services.googleAnalytics]
+  # Replace with the MizuSolar GA4 property ID once created
+  id = ""
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[outputFormats.RSS]
+  baseName = "feed"
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[params]
+  env = "production"
+  description = "Hands-on, engineering-first testing of plug-in balcony solar, home batteries and portable power stations: real output data, state laws and payback math."
+  author = "Jared Shimizu"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+  ShowWordCount = false
+  ShowRssButtonInSectionTermList = true
+  disableSpecial1stPost = true
+  mainSections = ["posts"]
+
+  [params.homeInfoParams]
+    Title = "Plug-in solar, tested."
+    Content = "Real-world output numbers, UL 3700 certification checks, state-by-state rules and payback math for balcony solar kits, home batteries and power stations. Measured in Southern California, not copied from a spec sheet."
+
+  [[params.socialIcons]]
+    name = "email"
+    url = "mailto:mizubikes@gmail.com"
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/feed.xml"
+
+  [params.cover]
+    responsiveImages = true
+    hidden = false
+    hiddenInList = false
+    hiddenInSingle = false
+
+  [params.fuseOpts]
+    isCaseSensitive = false
+    shouldSort = true
+    location = 0
+    distance = 1000
+    threshold = 0.4
+    minMatchCharLength = 0
+    keys = ["title", "permalink", "summary", "content"]
+
+# Every menu entry has an identifier so PaperMod's site.GetPage lookup
+# never falls back to the Name and collides with a tag (the mizumakes "Gear" bug).
+[menu]
+  [[menu.main]]
+    identifier = "articles"
+    name = "Articles"
+    url = "/posts/"
+    weight = 10
+  # Uncomment each category tab once it has at least one post,
+  # otherwise the link points at a page Hugo never generates (404).
+  # [[menu.main]]
+  #   identifier = "balcony-solar"
+  #   name = "Balcony Solar"
+  #   url = "/categories/balcony-solar/"
+  #   weight = 20
+  # [[menu.main]]
+  #   identifier = "power-stations"
+  #   name = "Power Stations"
+  #   url = "/categories/power-stations/"
+  #   weight = 30
+  # [[menu.main]]
+  #   identifier = "state-laws"
+  #   name = "State Laws"
+  #   url = "/categories/state-laws/"
+  #   weight = 40
+  # [[menu.main]]
+  #   identifier = "reviews"
+  #   name = "Reviews"
+  #   url = "/categories/reviews/"
+  #   weight = 50
+  [[menu.main]]
+    identifier = "search"
+    name = "Search"
+    url = "/search/"
+    weight = 80
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 90
