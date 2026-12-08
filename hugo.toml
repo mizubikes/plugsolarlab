@@ -71,49 +71,49 @@ pagination.pagerSize = 12
 # never falls back to the Name and collides with a tag (the mizumakes "Gear" bug).
 [menu]
   [[menu.main]]
-    identifier = "articles"
+    identifier = "nav-articles"
     name = "Articles"
     url = "/posts/"
     weight = 10
   # Uncomment each category tab once it has at least one post,
   # otherwise the link points at a page Hugo never generates (404).
   # [[menu.main]]
-  #   identifier = "balcony-solar"
+  #   identifier = "nav-balcony-solar"
   #   name = "Balcony Solar"
   #   url = "/categories/balcony-solar/"
   #   weight = 20
   # [[menu.main]]
-  #   identifier = "power-stations"
+  #   identifier = "nav-power-stations"
   #   name = "Power Stations"
   #   url = "/categories/power-stations/"
   #   weight = 30
   [[menu.main]]
-    identifier = "state-laws"
+    identifier = "nav-state-laws"
     name = "State Laws"
     url = "/plug-in-solar-laws-by-state/"
     weight = 40
   # [[menu.main]]
-  #   identifier = "reviews"
+  #   identifier = "nav-reviews"
   #   name = "Reviews"
   #   url = "/categories/reviews/"
   #   weight = 50
   [[menu.main]]
-    identifier = "prices"
+    identifier = "nav-prices"
     name = "Prices"
     url = "/prices/"
     weight = 25
   [[menu.main]]
-    identifier = "calculator"
+    identifier = "nav-calculator"
     name = "Calculator"
     url = "/plug-in-solar-calculator/"
     weight = 30
   [[menu.main]]
-    identifier = "search"
+    identifier = "nav-search"
     name = "Search"
     url = "/search/"
     weight = 80
   [[menu.main]]
-    identifier = "about"
+    identifier = "nav-about"
     name = "About"
     url = "/about/"
     weight = 90
