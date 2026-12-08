@@ -1,0 +1,110 @@
+# Plug-in solar kit + home battery price tracker watchlist
+# ---------------------------------------------------------
+# The daily GitHub Action (scripts/kit_prices.py) reads this file, pulls the
+# current price from each brand's own Shopify store and writes
+# data/kit_prices.json + data/kit_history.json.
+#
+# Fields
+#   id        unique slug
+#   brand     display brand
+#   name      display name
+#   group     kits | batteries  (which table it appears in)
+#   watts     panel DC watts in the kit (kits) -> shows $/W
+#   wh        battery capacity in Wh (batteries) -> shows $/kWh
+#   note      short honest note shown under the name
+#   link      your affiliate link (falls back to the store page if empty)
+#   store     Shopify price source
+#     base / handle / match / exclude   same rules as mizumakes filament tracker
+#
+# Brands without a public Shopify feed (Anker SOLIX) are listed with only a
+# link and no price.
+
+groups:
+  - key: kits
+    title: "Plug-in solar kits"
+    blurb: "Panels plus a plug-in microinverter. Most state laws cap output at 1,200 W, so bigger kits need to be limited in software or are only for states with higher caps."
+  - key: batteries
+    title: "Batteries that pair with plug-in solar"
+    blurb: "Storage lets you use daytime solar at night instead of sending it to the grid for little or no credit."
+
+items:
+  - id: ecoflow-stream-micro-400
+    brand: EcoFlow
+    name: "STREAM Microinverter + 400W panel"
+    group: kits
+    watts: 400
+    store: {base: "https://us.ecoflow.com", handle: "stream-microinverter", match: ["400W Solar Panels"], exclude: ["2 ×", "4 ×"]}
+
+  - id: ecoflow-stream-micro-800
+    brand: EcoFlow
+    name: "STREAM Microinverter + 2 × 400W panels"
+    group: kits
+    watts: 800
+    store: {base: "https://us.ecoflow.com", handle: "stream-microinverter", match: ["2 × 400W"]}
+
+  - id: ecoflow-stream-micro-1600
+    brand: EcoFlow
+    name: "STREAM Microinverter + 4 × 400W panels"
+    group: kits
+    watts: 1600
+    note: "1,600 W of panels; output has to stay under your state's cap (1,200 W in most states, 1,920 W in Colorado)."
+    store: {base: "https://us.ecoflow.com", handle: "stream-microinverter", match: ["4 × 400W"]}
+
+  - id: ecoflow-stream-ultra-800
+    brand: EcoFlow
+    name: "STREAM Ultra + 2 × 400W panels"
+    group: kits
+    watts: 800
+    note: "Includes a 1.92 kWh battery, so $/W looks high next to panel-only kits."
+    store: {base: "https://us.ecoflow.com", handle: "stream-ultra", match: ["2 × 400W"]}
+
+  - id: brightsaver-flex
+    brand: Bright Saver
+    name: "Flex 180W / 360W kits"
+    group: kits
+    watts: 360
+    note: "Sold at cost to $29/yr members by a nonprofit. Prices aren't published in a feed, so check their site."
+    link: "https://www.brightsaver.org/"
+
+  - id: ecoflow-stream-ultra
+    brand: EcoFlow
+    name: "STREAM Ultra (battery only)"
+    group: batteries
+    wh: 1920
+    store: {base: "https://us.ecoflow.com", handle: "stream-ultra", match: ["STREAM Ultra"], exclude: ["+"]}
+
+  - id: ecoflow-delta-3-plus
+    brand: EcoFlow
+    name: "DELTA 3 Plus"
+    group: batteries
+    wh: 1024
+    note: "Portable power station; pairs with plug-in panels through its solar input, not the wall outlet."
+    store: {base: "https://us.ecoflow.com", handle: "delta-3-plus-portable-power-station", match: ["DELTA 3 Plus"], exclude: ["+"]}
+
+  - id: bluetti-premium-100-v2
+    brand: BLUETTI
+    name: "Premium 100 V2"
+    group: batteries
+    wh: 1024
+    store: {base: "https://www.bluettipower.com", handle: "bluetti-premium-100-v2-portable-power-station", match: ["Premium 100 V2"], exclude: ["Solar"]}
+
+  - id: jackery-homepower-2000-plus-v2-4kwh
+    brand: Jackery
+    name: "HomePower 2000 Plus v2 + extra battery (4 kWh)"
+    group: batteries
+    wh: 4096
+    store: {base: "https://www.jackery.com", handle: "jackery-homepower-2000-plus-v2-4kwh", match: ["Battery Pack 2000 Plus v2"], exclude: ["500W", "200W"]}
+
+  - id: jackery-homepower-3600-plus
+    brand: Jackery
+    name: "HomePower 3600 Plus"
+    group: batteries
+    wh: 3584
+    store: {base: "https://www.jackery.com", handle: "homepower-3600-plus", match: ["HomePower 3600 Plus"], exclude: ["SolarSaga", "Red Cross", "7.2kWh", "Double"]}
+
+  - id: anker-solix-solarbank
+    brand: Anker SOLIX
+    name: "Solarbank and SOLIX F-series"
+    group: batteries
+    note: "Anker's US store has no public price feed, so prices aren't tracked here."
+    link: "https://www.ankersolix.com/"

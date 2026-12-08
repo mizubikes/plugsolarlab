@@ -1,0 +1,53 @@
+{{- define "main" }}
+{{- $cfg := hugo.Data.kits -}}
+{{- $p := hugo.Data.kit_prices -}}
+<article class="post-single">
+  <header class="post-header">
+    {{ partial "breadcrumbs.html" . }}
+    <h1 class="post-title">{{ .Title }}</h1>
+    {{- with .Description }}<div class="post-description">{{ . }}</div>{{ end }}
+    {{- with $p.updated }}<div class="post-meta">Prices checked {{ time.Format "January 2, 2006" . }} · updated daily</div>{{ end }}
+  </header>
+  <div class="post-content">
+    {{ .Content }}
+    {{- range $cfg.groups }}
+      {{- $g := . }}
+      <h2 id="{{ $g.key }}">{{ $g.title }}</h2>
+      <p class="kp-blurb">{{ $g.blurb }}</p>
+      <div class="kp-list">
+      {{- range where $cfg.items "group" $g.key }}
+        {{- $it := . -}}
+        {{- $r := index $p.items .id | default dict -}}
+        {{- $href := .link | default $r.store_url -}}
+        <div class="kp-row{{ if $r.deal }} kp-deal{{ end }}">
+          <div class="kp-main">
+            <div class="kp-name"><span class="kp-brand">{{ .brand }}</span> {{ .name }}
+              {{- if $r.at_low }} <span class="ms-badge ms-ok">90-day low</span>{{ else if $r.deal }} <span class="ms-badge ms-ok">On sale</span>{{ end }}
+              {{- if and $r.price (not $r.available) }} <span class="ms-badge ms-pend">Out of stock</span>{{ end }}
+            </div>
+            {{- with .note }}<div class="kp-note">{{ . }}</div>{{ end }}
+            {{- if $r.price }}
+            <div class="kp-stats">
+              {{- with $r.per_w }}<span>${{ printf "%.2f" . }}/W</span>{{ end }}
+              {{- with $r.per_kwh }}<span>${{ lang.FormatNumber 0 . }}/kWh</span>{{ end }}
+              {{- if and $r.low_90 (ge $r.days_tracked 7) }}<span>90-day low ${{ lang.FormatNumber 0 $r.low_90 }}</span>{{ end }}
+              {{- with $r.days_tracked }}<span>{{ . }} day{{ if gt . 1 }}s{{ end }} tracked</span>{{ end }}
+            </div>
+            {{- end }}
+          </div>
+          <div class="kp-buy">
+            {{- if $r.price }}
+              <div class="kp-price">${{ lang.FormatNumber 0 $r.price }}{{ with $r.compare_at }} <s>${{ lang.FormatNumber 0 . }}</s>{{ end }}</div>
+            {{- else }}
+              <div class="kp-price kp-na">Price not tracked</div>
+            {{- end }}
+            {{- with $href }}<a class="ms-product-btn kp-btn" href="{{ . }}" rel="sponsored nofollow noopener" target="_blank">{{ if $r.price }}Check price{{ else }}See prices{{ end }}</a>{{ end }}
+          </div>
+        </div>
+      {{- end }}
+      </div>
+    {{- end }}
+    <p class="kp-foot">Prices come from each brand's own store and can change at any time. "On sale" means the store shows a markdown or the price is at least 10% under its 90-day median. Some links are affiliate links; see the <a href="/affiliate-disclosure/">disclosure</a>.</p>
+  </div>
+</article>
+{{- end }}
