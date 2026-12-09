@@ -1,4 +1,6 @@
 {{- define "main" }}
+{{- $d := hugo.Data.states }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Dataset" "name" "Plug-in (balcony) solar laws by U.S. state" "description" "Status of plug-in and balcony solar legislation in all 50 states and DC: bill number, signing date, effective date and wattage cap." "url" .Permalink "dateModified" $d.updated "creator" (dict "@type" "Organization" "name" "PlugSolarLab" "url" site.BaseURL) "license" "https://creativecommons.org/licenses/by/4.0/" "spatialCoverage" "United States" | jsonify | safeJS }}</script>
 {{- $d := hugo.Data.states -}}
 {{- $labels := dict "legal" "Legal now" "signed" "Signed, starts soon" "awaiting" "Awaiting signature" "active" "Bill in progress" "deferred" "Back in 2027" "none" "No bill yet" -}}
 {{- $order := slice "legal" "signed" "awaiting" "active" "deferred" "none" -}}

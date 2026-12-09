@@ -71,6 +71,7 @@
     var zip=$('pc-zip').value.trim(), w=+$('pc-watts').value, tilt=$('pc-mount').value, az=$('pc-az').value;
     $('pc-err').hidden=true; $('pc-out').hidden=true;
     var btn=document.querySelector('.pc-go'); btn.disabled=true; btn.textContent='Calculating…';
+    try{var q=new URLSearchParams({zip:zip,watts:w,tilt:tilt,az:az,price:$('pc-price').value});if($('pc-rate').value)q.set('rate',$('pc-rate').value);history.replaceState(null,'','?'+q.toString());}catch(_){}
     fetch('/api/pvwatts?zip='+zip+'&watts='+w+'&tilt='+tilt+'&azimuth='+az)
       .then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d}})})
       .then(function(res){
@@ -91,6 +92,12 @@
       })
       .catch(function(){btn.disabled=false; btn.textContent='Calculate'; $('pc-err').textContent='Network error. Try again.'; $('pc-err').hidden=false;});
   });
+  try{
+    var P=new URLSearchParams(location.search);
+    var map={zip:'pc-zip',watts:'pc-watts',tilt:'pc-mount',az:'pc-az',price:'pc-price',rate:'pc-rate',self:'pc-self'};
+    Object.keys(map).forEach(function(k){var v=P.get(k); if(v!==null&&/^[\d.]+$/.test(v)) $(map[k]).value=v;});
+    if(/^\d{5}$/.test(P.get('zip')||'')) $('pc-form').requestSubmit();
+  }catch(_){}
 })();
 </script>
 {{- end }}
