@@ -1,6 +1,5 @@
 # One topic per line, phrased the way people search. The auto-drafter uses the top line, then deletes it.
 # Dec 2026 starting queue: "is it legal in my state" questions for the biggest new markets first, then money and how-to questions.
-Is balcony solar legal in California? What SB 868 allows starting January 2027
 How much can a plug-in solar panel save? Real numbers by state
 What is UL 3700 and why plug-in solar kits need it
 Is balcony solar legal in New Jersey? The Garden State Balcony Solar Act explained
