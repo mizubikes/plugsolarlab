@@ -32,7 +32,7 @@ Output is capped at 1,200 watts of aggregated AC per dwelling. That is a per-hom
 
 The device must meet the latest National Electrical Code and the California Electrical Code, and be certified as a plug-in photovoltaic system by Underwriters Laboratories or an equivalent nationally recognized testing laboratory. It also has to stop feeding electricity back to the grid during an outage.
 
-In return, qualifying devices are exempt from all interconnection requirements, including any interconnection agreement. The bill doesn't name UL 3700, but that is the only certification written for a complete plug-in system.
+In return, qualifying devices are exempt from all interconnection requirements, including any interconnection agreement. The bill doesn't name [UL 3700](/posts/what-is-ul-3700/), but that is the only certification written for a complete plug-in system.
 
 The law also has an expiration date. From January 1, 2030, selling a receptacle-connected solar device that doesn't meet the definition is prohibited. The law sunsets on January 1, 2030, so the Legislature would have to extend it. Treat the 2030 date as a real planning risk for payback beyond year three.
 

@@ -88,6 +88,8 @@
         var max=Math.max.apply(null,d.ac_monthly);
         $('pc-bars').innerHTML=d.ac_monthly.map(function(v,i){return '<div class="pc-bar"><i style="height:'+(v/max*100)+'%" title="'+Math.round(v)+' kWh"></i><b>'+M[i]+'</b></div>'}).join('');
         $('pc-law').textContent=lawText(d.state);
+        var sp=LAWS.filter(function(x){return x.code===d.state})[0];
+        if(sp&&sp.post){var a=document.createElement('a');a.href=sp.post;a.textContent=' Read the '+sp.name+' guide →';$('pc-law').appendChild(a);}
         $('pc-out').hidden=false;
       })
       .catch(function(){btn.disabled=false; btn.textContent='Calculate'; $('pc-err').textContent='Network error. Try again.'; $('pc-err').hidden=false;});
