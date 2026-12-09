@@ -7,8 +7,7 @@ categories: ["state-laws"]
 tags: ["california", "sb-868", "ul-3700", "plug-in-solar-law"]
 cover:
   image: "/images/is-balcony-solar-legal-in-california-cover.webp"
-  alt: "Small solar panel mounted on an apartment balcony railing"
-  caption: "Photo: civali / Pixabay"
+  alt: "Two plug-in solar panels on an apartment balcony railing, plugged into a wall outlet"
   relative: false
 draft: false
 ---

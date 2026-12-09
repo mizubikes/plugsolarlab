@@ -24,6 +24,7 @@ pagination.pagerSize = 12
   tag = "tags"
 
 [params]
+  images = ["/images/plugsolarlab-default-cover.webp"]
   env = "production"
   description = "Data-driven guides to plug-in balcony solar: modeled output by ZIP code, payback math, UL 3700 certification checks and state-by-state laws."
   author = "Jared Shimizu"
