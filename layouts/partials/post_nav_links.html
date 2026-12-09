@@ -1,0 +1,52 @@
+{{- /* PlugSolarLab: "Keep reading" related posts (internal links for readers and search), then PaperMod's prev/next nav */ -}}
+{{- if eq .Section "posts" }}
+{{- $page := . }}
+{{- $others := where (where site.RegularPages "Section" "posts") "Permalink" "ne" $page.Permalink }}
+{{- /* Slot 1: newest post in the same category from the last 45 days, so pages that
+       already rank pass links to fresh posts. Then tag-matched related posts. */}}
+{{- $fresh := slice }}
+{{- with $page.Params.categories }}
+  {{- $cat := index . 0 }}
+  {{- $cutoff := now.AddDate 0 0 -45 }}
+  {{- range $others.ByDate.Reverse }}
+    {{- if and (lt (len $fresh) 1) (in .Params.categories $cat) (gt .Date $cutoff) (gt .Date $page.Date) }}
+      {{- $fresh = $fresh | append . }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- $related := $fresh }}
+{{- range (site.RegularPages.Related $page) | append $others }}
+  {{- if and (lt (len $related) 3) (not (in $related .)) }}
+    {{- $related = $related | append . }}
+  {{- end }}
+{{- end }}
+{{- with $related }}
+<nav class="mz-related" aria-label="Related posts">
+  <div class="mz-related-title">Keep reading</div>
+  <ul>
+    {{- range . }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ if in $fresh . }} <em class="mz-new">New</em>{{ end }}</li>
+    {{- end }}
+  </ul>
+</nav>
+{{- end }}
+{{- end }}
+{{- $pages := where site.RegularPages "Type" "in" site.Params.mainSections }}
+{{- if and (gt (len $pages) 1) (in $pages . ) }}
+<nav class="paginav">
+  {{- with $pages.Next . }}
+  <a class="prev" href="{{ .Permalink }}">
+    <span class="title">« {{ i18n "prev_page" }}</span>
+    <br>
+    <span>{{- .Name -}}</span>
+  </a>
+  {{- end }}
+  {{- with $pages.Prev . }}
+  <a class="next" href="{{ .Permalink }}">
+    <span class="title">{{ i18n "next_page" }} »</span>
+    <br>
+    <span>{{- .Name -}}</span>
+  </a>
+  {{- end }}
+</nav>
+{{- end }}

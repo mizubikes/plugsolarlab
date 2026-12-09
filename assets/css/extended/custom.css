@@ -95,3 +95,9 @@
 .hd-price { font-size: 1.2rem; font-weight: 800; margin-top: auto; }
 .hd-price s { font-size: 0.8rem; color: var(--secondary); font-weight: 400; }
 .hd-meta { font-size: 0.78rem; color: var(--secondary); }
+
+.mz-related{margin:2rem 0 1rem;padding:1rem 1.25rem;border:1px solid var(--border);border-radius:10px}
+.mz-related-title{font-weight:700;margin-bottom:.5rem}
+.mz-related ul{margin:0;padding-left:1.1rem}
+.mz-related li{margin:.3rem 0}
+.mz-related .mz-new{font-style:normal;font-size:.7em;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#141414;background:#f5a524;border-radius:3px;padding:1px 5px;margin-left:6px;vertical-align:middle}

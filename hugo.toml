@@ -116,3 +116,17 @@ pagination.pagerSize = 12
     name = "About"
     url = "/about/"
     weight = 90
+
+[related]
+  includeNewer = true
+  threshold = 20
+  toLower = true
+  [[related.indices]]
+    name = "tags"
+    weight = 100
+  [[related.indices]]
+    name = "categories"
+    weight = 30
+  [[related.indices]]
+    name = "date"
+    weight = 10
