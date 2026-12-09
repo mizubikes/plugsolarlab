@@ -51,7 +51,7 @@ states:
   - {code: SD, name: South Dakota, status: none}
   - {code: TN, name: Tennessee, status: none}
   - {code: TX, name: Texas, status: none}
-  - {code: UT, name: Utah, status: enacted, bill: "HB 340", signed: "2025-03-25", effective: "2025-05-07", watts: 1200, note: "First state to legalize plug-in solar. No interconnection agreement needed for certified systems under the cap."}
+  - {code: UT, name: Utah, status: enacted, bill: "HB 340", signed: "2025-03-25", effective: "2025-05-07", watts: 1200, post: "/posts/is-balcony-solar-legal-in-utah/", note: "First state to legalize plug-in solar. No interconnection agreement needed for certified systems under the cap."}
   - {code: VT, name: Vermont, status: enacted, bill: "S 202", signed: "2026-06-16", effective: "2026-07-01", watts: 1200, note: "Utilities can't charge extra fees or require prior approval."}
   - {code: VA, name: Virginia, status: enacted, bill: "HB 395", signed: "2026-04-22", effective: "2027-01-01", watts: 1200}
   - {code: WA, name: Washington, status: deferred, bill: "SB 6050"}
