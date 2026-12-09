@@ -59,11 +59,11 @@ California's older Solar Rights Act limits HOA bans on solar, but it is written 
 
 Timelines vary. The bill's sponsors expect compliant models in the spring, while KQED's headline summary says mid-2027. Bloomberg reported early 2027. Plan on spring at the earliest.
 
-The certification gap is the hard part. A certified microinverter is not a certified system. As of mid-November, only components had been announced as certified to UL 3700, not complete systems, with one exception. The Mango Power S was announced in September 2026 as the first complete system certified by Intertek. Price reports conflict, so check the [price tracker](/prices/) before relying on any figure.
+The certification gap is the hard part. A certified microinverter is not a certified system. The only complete kit announced as of early December is the Mango Power S: on September 18, 2026, Mango Power said Intertek had certified it to UL 3700 ([announcement](https://now.solar/2026/09/18/mango-power-s-plug-in-solar-system-receives-ul-3700-certification-solarbytes/)). The 1200W kit pairs four 300 W panels with four Mango microinverters and listed at $2,399 on [mangopower.com](https://www.mangopower.com/products/mango-power-s-pipv-1200w-kit) on December 8, 2026. At 1,200 W it would use the entire per-home allowance on its own.
 
 On the component side, APsystems sells its EZ1-LV microinverter, certified to UL 3700, for $325 on its own. Hoymiles' HiFlow Pro is described as UL 3700-compliant, not certified. Those distinctions matter because California requires system-level certification. Be wary of marketplace listings that claim UL 3700 without naming the inverter, since you can't match them to a certifier's listing.
 
-If you want to watch these products, here are search links: [APsystems EZ1-LV microinverter](https://www.amazon.com/s?k=APsystems+EZ1-LV+microinverter&tag=mizubikes-web-20), [Hoymiles HiFlow Pro](https://www.amazon.com/s?k=Hoymiles+HiFlow+Pro&tag=mizubikes-web-20) and [Mango Power S](https://www.amazon.com/s?k=Mango+Power+S&tag=mizubikes-web-20). Don't buy for California until a complete kit lists system-level certification.
+If you want to watch these products, here are the links: [APsystems EZ1-LV microinverter](https://www.amazon.com/s?k=APsystems+EZ1-LV+microinverter&tag=mizubikes-web-20), [Hoymiles HiFlow Pro](https://www.amazon.com/s?k=Hoymiles+HiFlow+Pro&tag=mizubikes-web-20) and [Mango Power S](https://www.mangopower.com/products/mango-power-s-pipv-1200w-kit). Don't buy for California until a complete kit lists system-level certification.
 
 ## How much will a balcony kit save in California?
 
