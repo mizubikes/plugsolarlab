@@ -1,15 +1,56 @@
-{{- with site.Params.homeInfoParams }}
-<article class="first-entry home-info">
-    <header class="entry-header">
-        <h1>{{ .Title | markdownify }}</h1>
-    </header>
-    <div class="entry-content md-content">
-        {{ $opts := dict "display" "block" }}
-        {{ .Content | $.Page.RenderString $opts }}
-    </div>
-    <footer class="entry-footer">
-        {{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
-    </footer>
-</article>
+{{- /*
+  PlugSolarLab homepage hero: navy headline card + illustration, three live stat cards
+  (from data/states.yaml and data/kit_prices.json), then the "Today's best prices" strip.
+*/ -}}
+{{- $states := hugo.Data.states.states -}}
+{{- $enacted := len (where $states "status" "enacted") -}}
+{{- $awaiting := len (where $states "status" "awaiting") -}}
+{{- $p := hugo.Data.kit_prices -}}
+{{- $perw := slice -}}{{- $perkwh := slice -}}
+{{- range hugo.Data.kits.items -}}
+  {{- $r := index $p.items .id | default dict -}}
+  {{- if and $r.per_w $r.available }}{{ $perw = $perw | append $r.per_w }}{{ end -}}
+  {{- if and $r.per_kwh $r.available }}{{ $perkwh = $perkwh | append $r.per_kwh }}{{ end -}}
 {{- end -}}
+<section class="hx" aria-label="PlugSolarLab">
+  <div class="hx-card">
+    <p class="hx-eyebrow">Plug-in solar, by the numbers</p>
+    <h1 class="hx-title">Solar you just <em>plug in.</em><br>Know the payback before you buy.</h1>
+    <p class="hx-lede">Plug-in (balcony) solar is newly legal in a growing list of states and still barely covered. PlugSolarLab tracks the laws, the prices and modeled output for your ZIP code, with sources you can check.</p>
+    <div class="hx-cta">
+      <a class="hx-btn hx-btn-main" href="/plug-in-solar-calculator/">What would it save you?</a>
+      <a class="hx-btn" href="/plug-in-solar-laws-by-state/">Is it legal in your state?</a>
+    </div>
+    <ul class="hx-chips">
+      <li>For renters &amp; balconies</li>
+      <li>No installer, no roof</li>
+      <li>Plugs into a normal outlet</li>
+    </ul>
+  </div>
+  <figure class="hx-art">
+    <img src="/images/plugsolarlab-default-cover.webp" alt="Two plug-in solar panels on an apartment balcony railing, plugged into a wall outlet" width="1600" height="1067" fetchpriority="high">
+  </figure>
+</section>
+<section class="hx-stats" aria-label="Key numbers">
+  <a class="hx-stat" href="/plug-in-solar-laws-by-state/">
+    <span class="hx-num">{{ $enacted }}{{ with $awaiting }} <em>+{{ . }}</em>{{ end }}</span>
+    <span class="hx-label">states have signed plug-in solar laws{{ with $awaiting }}, and {{ . }} more {{ cond (eq . 1) "is" "are" }} waiting on a governor{{ end }}.</span>
+  </a>
+  {{- /* Lowest in-stock solar kit $/W; when every tracked kit is sold out, lowest battery $/kWh */}}
+  {{- if $perw }}
+  <a class="hx-stat" href="/prices/">
+    <span class="hx-num">${{ printf "%.2f" (index (sort $perw) 0) }}<em>/W</em></span>
+    <span class="hx-label">lowest in-stock solar kit price per watt on the tracker today. Updated every morning.</span>
+  </a>
+  {{- else if $perkwh }}
+  <a class="hx-stat" href="/prices/">
+    <span class="hx-num">${{ lang.FormatNumber 0 (index (sort $perkwh) 0) }}<em>/kWh</em></span>
+    <span class="hx-label">lowest in-stock battery storage price on the tracker today. Updated every morning.</span>
+  </a>
+  {{- end }}
+  <a class="hx-stat" href="/posts/is-balcony-solar-legal-in-california/">
+    <span class="hx-num">UL <em>3700</em></span>
+    <span class="hx-label">the safety certification most new state laws require. Only a few kits have it so far.</span>
+  </a>
+</section>
 {{- partial "home_deals.html" . -}}
