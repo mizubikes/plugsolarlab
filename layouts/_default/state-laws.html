@@ -39,14 +39,14 @@
       <tbody>
       {{- range $rows }}
         <tr class="ms-law-row" data-status="{{ .st }}" data-name="{{ lower .name }} {{ lower .code }}">
-          <td><strong>{{ .name }}</strong></td>
+          <td><strong>{{ if .post }}<a href="{{ .post }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}</strong></td>
           <td><span class="ms-law-badge ms-st-{{ .st }}">{{ index $labels .st }}</span></td>
           <td>{{ .bill | default "—" }}</td>
           <td>{{ with .effective }}{{ time.Format "Jan 2, 2006" . }}{{ else }}—{{ end }}</td>
           <td>{{ with .watts }}{{ lang.FormatNumber 0 . }} W{{ else }}—{{ end }}</td>
         </tr>
-        {{- with .note }}
-        <tr class="ms-law-note"><td colspan="5">{{ . }}</td></tr>
+        {{- if or .note .post }}
+        <tr class="ms-law-note"><td colspan="5">{{ .note }}{{ with .post }} <a href="{{ . }}">Full guide →</a>{{ end }}</td></tr>
         {{- end }}
       {{- end }}
       </tbody>

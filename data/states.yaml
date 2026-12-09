@@ -6,14 +6,14 @@
 #   deferred = bill introduced, expected back in 2027
 #   none     = no bill yet
 # Sources: brightsaver.org/state-tracker, canarymedia.com balcony solar tracker, state press releases.
-updated: "2026-12-08"
+updated: "2026-12-09"
 states:
   - {code: AL, name: Alabama, status: none}
   - {code: AK, name: Alaska, status: deferred, bill: "HB 257"}
   - {code: AZ, name: Arizona, status: deferred, bill: "SB 1606"}
   - {code: AR, name: Arkansas, status: none}
-  - {code: CA, name: California, status: enacted, bill: "SB 868", signed: "2026-09-30", effective: "2027-01-01", watts: 1200, note: "Requires UL 3700 or equivalent certification. Replaces interconnection with a free online utility registration form. Law sunsets Jan 1, 2030 unless extended."}
-  - {code: CO, name: Colorado, status: enacted, bill: "HB26-1007", signed: "2026-05-07", effective: "2026-08-12", watts: 1920, note: "Highest wattage cap of any state so far. Some outlets report a Jan 1, 2027 effective date; check the bill text before buying."}
+  - {code: CA, name: California, status: enacted, bill: "SB 868", signed: "2026-09-30", effective: "2027-01-01", watts: 1200, post: "/posts/is-balcony-solar-legal-in-california/", note: "Requires UL 3700 or equivalent certification. Replaces interconnection with a free online utility registration form. Law sunsets Jan 1, 2030 unless extended."}
+  - {code: CO, name: Colorado, status: enacted, bill: "HB26-1007", signed: "2026-05-07", effective: "2026-08-12", watts: 1920, note: "Highest wattage cap of any state so far. No utility approval or fees; utilities may require notice. From Jan 1, 2027: unlisted devices over 391 W can't be sold, and HOAs can't unreasonably ban kits.", post: "/posts/is-balcony-solar-legal-in-colorado/"}
   - {code: CT, name: Connecticut, status: enacted, bill: "HB 5340 (Public Act 26-127)", signed: "2026-06-04", effective: "2026-10-01", note: "Plug-in solar language was included in a broader 2026 solar bill."}
   - {code: DE, name: Delaware, status: deferred, bill: "SB 270"}
   - {code: FL, name: Florida, status: none}
