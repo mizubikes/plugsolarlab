@@ -23,13 +23,13 @@ There are catches. The kit has to be certified as a complete system, not just bu
 
 Until January 1, the old rules still apply. Until then, a plug-in kit needs a standard interconnection application like any other solar system. KQED reported that products on the market today don't yet meet the new requirements, so customers must register them as though they were rooftop solar.
 
-SB 868 is Chapter 985 of the 2026 statutes, titled "Electricity: portable solar generation devices." It was authored by Sen. Scott Wiener and had broad bipartisan support. KQED counted California as the 10th state to enact a plug-in law, after Utah went first in March 2025. You can check the status of other states in our [plug-in solar laws by state tracker](/plug-in-solar-laws-by-state/).
+SB 868 is Chapter 985 of the 2026 statutes, titled "Electricity: portable solar generation devices." It was authored by Sen. Scott Wiener and had broad bipartisan support. KQED counted California as the 10th state to enact a plug-in law, after Utah went first in March 2025. Other states' status is in the [plug-in solar laws by state tracker](/plug-in-solar-laws-by-state/).
 
 ## What does SB 868 actually allow?
 
 The bill defines a qualifying device by several conditions, and a kit has to meet all of them.
 
-Output is capped at 1,200 watts of aggregated AC per dwelling. That is a per-home limit, not a per-kit limit, so two 800 W kits would exceed it. At 120 V, 1,200 W works out to about 10 amps. That is my arithmetic, and it's worth remembering if the outlet shares a circuit with other loads.
+Output is capped at 1,200 watts of aggregated AC per dwelling. That is a per-home limit, not a per-kit limit, so two 800 W kits would exceed it. At 120 V, 1,200 W works out to about 10 amps, which matters if the outlet shares a circuit with other loads.
 
 The device must meet the latest National Electrical Code and the California Electrical Code, and be certified as a plug-in photovoltaic system by Underwriters Laboratories or an equivalent nationally recognized testing laboratory. It also has to stop feeding electricity back to the grid during an outage.
 
@@ -41,13 +41,13 @@ The law also has an expiration date. From January 1, 2030, selling a receptacle-
 
 You don't need permission. A utility can still ask you to tell it about the device. Utilities may require a simple online registration form listing the address, make, model and size, but the notification can't be turned into an approval. That covers municipal utilities as well. The bill removes Rule 21 applications and interconnection agreements for both investor-owned and municipal utilities.
 
-Utility opposition was real. PG&E and SDG&E opposed the bill, citing safety and costs to ratepayers without solar. Expect each utility to publish its own form after the effective date. I couldn't find any published form yet.
+Utility opposition was real. PG&E and SDG&E opposed the bill, citing safety and costs to ratepayers without solar. Expect each utility to publish its own form after the effective date. None had been published as of early December.
 
 ## Will California pay you for the power you export?
 
 No. The bill is silent on metering, credits and compensation. A device that is exempt from interconnection isn't placed on a net billing tariff. Only solar that your home consumes in real time lowers your bill.
 
-If you already have rooftop solar, the picture is murkier. SB 868 says nothing about net metering, and it doesn't say what happens to your NEM status if you add a kit. I'd hold off on adding one until your utility says in writing how it treats it.
+If you already have rooftop solar, the picture is murkier. SB 868 says nothing about net metering, and it doesn't say what happens to your NEM status if you add a kit. Hold off on adding one until your utility says in writing how it treats it.
 
 ## Can your landlord or HOA still say no?
 
@@ -59,7 +59,7 @@ California's older Solar Rights Act limits HOA bans on solar, but it is written 
 
 Timelines vary. The bill's sponsors expect compliant models in the spring, while KQED's headline summary says mid-2027. Bloomberg reported early 2027. Plan on spring at the earliest.
 
-The certification gap is the hard part. A certified microinverter is not a certified system. As of mid-November, only components had been announced as certified to UL 3700, not complete systems, with one exception. The Mango Power S was announced in September 2026 as the first complete system certified by Intertek. Price reports conflict, so check our [price tracker](/prices/) before relying on any figure.
+The certification gap is the hard part. A certified microinverter is not a certified system. As of mid-November, only components had been announced as certified to UL 3700, not complete systems, with one exception. The Mango Power S was announced in September 2026 as the first complete system certified by Intertek. Price reports conflict, so check the [price tracker](/prices/) before relying on any figure.
 
 On the component side, APsystems sells its EZ1-LV microinverter, certified to UL 3700, for $325 on its own. Hoymiles' HiFlow Pro is described as UL 3700-compliant, not certified. Those distinctions matter because California requires system-level certification. Be wary of marketplace listings that claim UL 3700 without naming the inverter, since you can't match them to a certifier's listing.
 
@@ -69,9 +69,9 @@ If you want to watch these products, here are search links: [APsystems EZ1-LV mi
 
 Savings equal the kWh you use from the kit times your rate.
 
-For production, NREL's PVWatts model shows Los Angeles at about 1,677 kWh per kW per year for a south-facing panel at 20 degrees tilt. Orientation costs output. In Los Angeles, west-facing is about 12% lower, east-facing about 16% lower, and north-facing about 31% lower. A vertical railing mount tilts the panel well past its best angle and usually adds shading from the balcony itself. I don't have a sourced vertical figure, so run PVWatts at 90 degrees for your address.
+For production, NREL's PVWatts model shows Los Angeles at about 1,677 kWh per kW per year for a south-facing panel at 20 degrees tilt. Orientation costs output. In Los Angeles, west-facing is about 12% lower, east-facing about 16% lower, and north-facing about 31% lower. A vertical railing mount tilts the panel well past its best angle and usually adds shading from the balcony itself. For a vertical mount, run the [payback calculator](/plug-in-solar-calculator/) with the balcony-railing (90°) option for your ZIP code.
 
-For rates, EIA put California's average residential price at 32.58¢ per kWh for January through August 2026. I use that below. Your actual marginal rate depends on your utility and plan. For the system price, I use about $1,100 for an 800 W kit with a UL-certified microinverter. That is a reference price, not a California-compliant quote.
+For rates, EIA put California's average residential price at 32.58¢ per kWh for January through August 2026, and that rate is used below. Your actual marginal rate depends on your utility and plan. The system price used is about $1,100 for an 800 W kit with a UL-certified microinverter. That is a reference price, not a California-compliant quote.
 
 | Scenario (800 W of panels) | Modeled kWh/yr | Share used at home | kWh used | Savings/yr at $0.3258 | Payback on $1,100 |
 |---|---|---|---|---|---|
@@ -79,9 +79,9 @@ For rates, EIA put California's average residential price at 32.58¢ per kWh for
 | Typical: railing mount, some shading (assumed 70% of model) | 939 | 75% | 704 | about $229 | about 4.8 years |
 | Poor: north-leaning, empty home by day | 926 | 50% | 463 | about $151 | about 7.3 years |
 
-The good case is 800 W × 1.677 kWh/W. The typical case applies my 70% assumption, which is not a published figure. The poor case uses the 31% north-facing penalty. The self-use shares are also my assumptions. Plug your own numbers into the [payback calculator](/plug-in-solar-calculator/).
+The good case is 800 W × 1.677 kWh/W. The typical case assumes 70% of modeled output, which is an estimate, not a published figure. The poor case uses the 31% north-facing penalty. The self-use shares are estimates too. Plug your own numbers into the [payback calculator](/plug-in-solar-calculator/).
 
-Supporters told KQED a kit could cover up to 20% of household use and cut bills by as much as $500 a year for a small apartment. My good case is the top of what the math supports. The 2030 sunset also caps how long you can count on the exemption.
+Supporters told KQED a kit could cover up to 20% of household use and cut bills by as much as $500 a year for a small apartment. The good case above is the top of what the math supports. The 2030 sunset also caps how long you can count on the exemption.
 
 ## Is a California balcony solar kit worth it for you?
 
