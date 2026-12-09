@@ -1,0 +1,40 @@
+{{- /*
+  "Today's best kit prices" strip on the homepage, from the daily price tracker.
+  Shows up to 3 tracked, in-stock items: on-sale items first (biggest markdown),
+  then the lowest $/W kit and lowest $/kWh battery so the strip is never empty.
+*/ -}}
+{{- $cfg := hugo.Data.kits -}}
+{{- $p := hugo.Data.kit_prices -}}
+{{- $rows := slice -}}
+{{- range $cfg.items -}}
+  {{- $r := index $p.items .id | default dict -}}
+  {{- if and $r.price $r.available -}}
+    {{- $off := 0.0 -}}
+    {{- with $r.compare_at }}{{ $off = sub 1.0 (div $r.price .) }}{{ end -}}
+    {{- $rows = $rows | append (merge . $r (dict "off" $off)) -}}
+  {{- end -}}
+{{- end -}}
+{{- $sale := where (sort $rows "off" "desc") "off" "gt" 0.0 -}}
+{{- $pick := first 3 $sale -}}
+{{- $ids := slice -}}{{- range $pick }}{{ $ids = $ids | append .id }}{{ end -}}
+{{- $best := slice -}}
+{{- with first 1 (sort (where $rows "group" "kits") "per_w") }}{{ $best = $best | append . }}{{ end -}}
+{{- with first 1 (sort (where $rows "group" "batteries") "per_kwh") }}{{ $best = $best | append . }}{{ end -}}
+{{- range $best -}}
+  {{- if and (lt (len $pick) 3) (not (in $ids .id)) -}}{{- $pick = $pick | append . -}}{{- $ids = $ids | append .id -}}{{- end -}}
+{{- end -}}
+{{- with $pick }}
+<section class="hd-strip" aria-label="Today's best kit prices">
+  <div class="hd-head"><h2>Today's best prices</h2><a href="/prices/">All prices →</a></div>
+  <div class="hd-grid">
+  {{- range . }}
+    <a class="hd-card" href="{{ .link | default .store_url }}" rel="sponsored nofollow noopener" target="_blank">
+      <span class="hd-brand">{{ .brand }}</span>
+      <span class="hd-name">{{ .name }}</span>
+      <span class="hd-price">${{ lang.FormatNumber 0 .price }}{{ with .compare_at }} <s>${{ lang.FormatNumber 0 . }}</s>{{ end }}</span>
+      <span class="hd-meta">{{ if gt .off 0.0 }}{{ math.Round (mul .off 100) }}% off · {{ end }}{{ with .per_w }}${{ printf "%.2f" . }}/W{{ end }}{{ with .per_kwh }}${{ lang.FormatNumber 0 . }}/kWh{{ end }}</span>
+    </a>
+  {{- end }}
+  </div>
+</section>
+{{- end }}
