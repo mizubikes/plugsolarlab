@@ -1,6 +1,5 @@
 # One topic per line, phrased the way people search. The auto-drafter uses the top line, then deletes it.
 # Dec 2026 starting queue: "is it legal in my state" questions for the biggest new markets first, then money and how-to questions.
-How much can a plug-in solar panel save? Real numbers by state
 Is balcony solar legal in New Jersey? The Garden State Balcony Solar Act explained
 EcoFlow STREAM Microinverter vs STREAM Ultra: do you need the battery?
 Is balcony solar legal in Virginia? HB 395 and the January 2027 start date
