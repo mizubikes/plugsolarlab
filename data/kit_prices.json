@@ -7,9 +7,9 @@
     "bluetti-premium-100-v2": {
       "at_low": false,
       "available": true,
-      "checked_at": "2026-12-10T04:17:58+00:00",
+      "checked_at": "2026-12-11T06:40:51+00:00",
       "compare_at": null,
-      "days_tracked": 2,
+      "days_tracked": 3,
       "deal": false,
       "high_30": 849.0,
       "high_90": 849.0,
@@ -32,9 +32,9 @@
     "ecoflow-delta-3-plus": {
       "at_low": false,
       "available": true,
-      "checked_at": "2026-12-10T04:17:58+00:00",
+      "checked_at": "2026-12-11T06:40:51+00:00",
       "compare_at": 799.0,
-      "days_tracked": 2,
+      "days_tracked": 3,
       "deal": true,
       "high_30": 719.0,
       "high_90": 719.0,
@@ -53,9 +53,9 @@
     "ecoflow-stream-micro-1600": {
       "at_low": false,
       "available": false,
-      "checked_at": "2026-12-10T04:17:58+00:00",
+      "checked_at": "2026-12-11T06:40:51+00:00",
       "compare_at": null,
-      "days_tracked": 2,
+      "days_tracked": 3,
       "deal": false,
       "high_30": 1899.0,
       "high_90": 1899.0,
@@ -74,9 +74,9 @@
     "ecoflow-stream-micro-400": {
       "at_low": false,
       "available": false,
-      "checked_at": "2026-12-10T04:17:58+00:00",
+      "checked_at": "2026-12-11T06:40:51+00:00",
       "compare_at": null,
-      "days_tracked": 2,
+      "days_tracked": 3,
       "deal": false,
       "high_30": 799.0,
       "high_90": 799.0,
@@ -95,9 +95,9 @@
     "ecoflow-stream-micro-800": {
       "at_low": false,
       "available": false,
-      "checked_at": "2026-12-10T04:17:58+00:00",
+      "checked_at": "2026-12-11T06:40:51+00:00",
       "compare_at": null,
-      "days_tracked": 2,
+      "days_tracked": 3,
       "deal": false,
       "high_30": 1099.0,
       "high_90": 1099.0,
@@ -116,9 +116,9 @@
     "ecoflow-stream-ultra": {
       "at_low": false,
       "available": true,
-      "checked_at": "2026-12-10T04:17:58+00:00",
+      "checked_at": "2026-12-11T06:40:51+00:00",
       "compare_at": 1599.0,
-      "days_tracked": 2,
+      "days_tracked": 3,
       "deal": true,
       "high_30": 1499.0,
       "high_90": 1499.0,
@@ -137,9 +137,9 @@
     "ecoflow-stream-ultra-800": {
       "at_low": false,
       "available": false,
-      "checked_at": "2026-12-10T04:17:58+00:00",
+      "checked_at": "2026-12-11T06:40:51+00:00",
       "compare_at": null,
-      "days_tracked": 2,
+      "days_tracked": 3,
       "deal": false,
       "high_30": 1999.0,
       "high_90": 1999.0,
@@ -158,9 +158,9 @@
     "jackery-homepower-2000-plus-v2-4kwh": {
       "at_low": false,
       "available": true,
-      "checked_at": "2026-12-10T04:17:58+00:00",
+      "checked_at": "2026-12-11T06:40:51+00:00",
       "compare_at": null,
-      "days_tracked": 2,
+      "days_tracked": 3,
       "deal": false,
       "high_30": 1889.0,
       "high_90": 1889.0,
@@ -179,9 +179,9 @@
     "jackery-homepower-3600-plus": {
       "at_low": false,
       "available": false,
-      "checked_at": "2026-12-10T04:17:58+00:00",
+      "checked_at": "2026-12-11T06:40:51+00:00",
       "compare_at": null,
-      "days_tracked": 2,
+      "days_tracked": 3,
       "deal": false,
       "high_30": 1899.0,
       "high_90": 1899.0,
@@ -198,5 +198,5 @@
       "variant": "HomePower 3600 Plus"
     }
   },
-  "updated": "2026-12-10T04:17:58+00:00"
+  "updated": "2026-12-11T06:40:51+00:00"
 }
