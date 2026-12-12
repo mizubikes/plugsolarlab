@@ -7,9 +7,9 @@
     "bluetti-premium-100-v2": {
       "at_low": false,
       "available": true,
-      "checked_at": "2026-12-11T06:40:51+00:00",
+      "checked_at": "2026-12-12T06:37:53+00:00",
       "compare_at": null,
-      "days_tracked": 3,
+      "days_tracked": 4,
       "deal": false,
       "high_30": 849.0,
       "high_90": 849.0,
@@ -36,6 +36,7 @@
       "compare_at": 799.0,
       "days_tracked": 3,
       "deal": true,
+      "error": "HTTP 403 for https://us.ecoflow.com/products/delta-3-plus-portable-power-station.js",
       "high_30": 719.0,
       "high_90": 719.0,
       "id": "ecoflow-delta-3-plus",
@@ -46,7 +47,7 @@
       "per_kwh": 702.0,
       "price": 719.0,
       "source": "store",
-      "stale": false,
+      "stale": true,
       "store_url": "https://us.ecoflow.com/products/delta-3-plus-portable-power-station?variant=41826182496329",
       "variant": "DELTA 3 Plus"
     },
@@ -57,6 +58,7 @@
       "compare_at": null,
       "days_tracked": 3,
       "deal": false,
+      "error": "HTTP 403 for https://us.ecoflow.com/products/stream-microinverter.js",
       "high_30": 1899.0,
       "high_90": 1899.0,
       "id": "ecoflow-stream-micro-1600",
@@ -67,7 +69,7 @@
       "per_w": 1.19,
       "price": 1899.0,
       "source": "store",
-      "stale": false,
+      "stale": true,
       "store_url": "https://us.ecoflow.com/products/stream-microinverter?variant=54376092008521",
       "variant": "STREAM Microinverter + 4 × 400W Rigid Solar Panels"
     },
@@ -78,6 +80,7 @@
       "compare_at": null,
       "days_tracked": 3,
       "deal": false,
+      "error": "HTTP 403 for https://us.ecoflow.com/products/stream-microinverter.js",
       "high_30": 799.0,
       "high_90": 799.0,
       "id": "ecoflow-stream-micro-400",
@@ -88,7 +91,7 @@
       "per_w": 2.0,
       "price": 799.0,
       "source": "store",
-      "stale": false,
+      "stale": true,
       "store_url": "https://us.ecoflow.com/products/stream-microinverter?variant=55822631764041",
       "variant": "STREAM Microinverter + 400W Solar Panels"
     },
@@ -99,6 +102,7 @@
       "compare_at": null,
       "days_tracked": 3,
       "deal": false,
+      "error": "HTTP 403 for https://us.ecoflow.com/products/stream-microinverter.js",
       "high_30": 1099.0,
       "high_90": 1099.0,
       "id": "ecoflow-stream-micro-800",
@@ -109,7 +113,7 @@
       "per_w": 1.37,
       "price": 1099.0,
       "source": "store",
-      "stale": false,
+      "stale": true,
       "store_url": "https://us.ecoflow.com/products/stream-microinverter?variant=54376091975753",
       "variant": "STREAM Microinverter + 2 × 400W Rigid Solar Panels"
     },
@@ -120,6 +124,7 @@
       "compare_at": 1599.0,
       "days_tracked": 3,
       "deal": true,
+      "error": "HTTP 403 for https://us.ecoflow.com/products/stream-ultra.js",
       "high_30": 1499.0,
       "high_90": 1499.0,
       "id": "ecoflow-stream-ultra",
@@ -130,7 +135,7 @@
       "per_kwh": 781.0,
       "price": 1499.0,
       "source": "store",
-      "stale": false,
+      "stale": true,
       "store_url": "https://us.ecoflow.com/products/stream-ultra?variant=54376072413257",
       "variant": "STREAM Ultra"
     },
@@ -141,6 +146,7 @@
       "compare_at": null,
       "days_tracked": 3,
       "deal": false,
+      "error": "HTTP 403 for https://us.ecoflow.com/products/stream-ultra.js",
       "high_30": 1999.0,
       "high_90": 1999.0,
       "id": "ecoflow-stream-ultra-800",
@@ -151,7 +157,7 @@
       "per_w": 2.5,
       "price": 1999.0,
       "source": "store",
-      "stale": false,
+      "stale": true,
       "store_url": "https://us.ecoflow.com/products/stream-ultra?variant=54415990980681",
       "variant": "STREAM Ultra + 2 × 400W Rigid Solar Panels"
     },
@@ -162,6 +168,7 @@
       "compare_at": null,
       "days_tracked": 3,
       "deal": false,
+      "error": "HTTP 403 for https://www.jackery.com/products/jackery-homepower-2000-plus-v2-4kwh.js",
       "high_30": 1889.0,
       "high_90": 1889.0,
       "id": "jackery-homepower-2000-plus-v2-4kwh",
@@ -172,7 +179,7 @@
       "per_kwh": 461.0,
       "price": 1889.0,
       "source": "store",
-      "stale": false,
+      "stale": true,
       "store_url": "https://www.jackery.com/products/jackery-homepower-2000-plus-v2-4kwh?variant=44331223056471",
       "variant": "HomePower 2000 Plus v2 + Battery Pack 2000 Plus v2"
     },
@@ -183,6 +190,7 @@
       "compare_at": null,
       "days_tracked": 3,
       "deal": false,
+      "error": "HTTP 403 for https://www.jackery.com/products/homepower-3600-plus.js",
       "high_30": 1899.0,
       "high_90": 1899.0,
       "id": "jackery-homepower-3600-plus",
@@ -193,10 +201,10 @@
       "per_kwh": 530.0,
       "price": 1899.0,
       "source": "store",
-      "stale": false,
+      "stale": true,
       "store_url": "https://www.jackery.com/products/homepower-3600-plus?variant=41988733599831",
       "variant": "HomePower 3600 Plus"
     }
   },
-  "updated": "2026-12-11T06:40:51+00:00"
+  "updated": "2026-12-12T06:37:53+00:00"
 }
