@@ -7,7 +7,7 @@
     "bluetti-premium-100-v2": {
       "at_low": false,
       "available": true,
-      "checked_at": "2026-12-16T06:39:14+00:00",
+      "checked_at": "2026-12-16T21:49:58+00:00",
       "compare_at": null,
       "days_tracked": 8,
       "deal": false,
@@ -32,7 +32,7 @@
     "ecoflow-delta-3-plus": {
       "at_low": false,
       "available": true,
-      "checked_at": "2026-12-16T06:39:14+00:00",
+      "checked_at": "2026-12-16T21:49:58+00:00",
       "compare_at": 799.0,
       "days_tracked": 7,
       "deal": true,
@@ -53,7 +53,7 @@
     "ecoflow-stream-micro-1600": {
       "at_low": false,
       "available": false,
-      "checked_at": "2026-12-16T06:39:14+00:00",
+      "checked_at": "2026-12-16T21:49:58+00:00",
       "compare_at": null,
       "days_tracked": 7,
       "deal": false,
@@ -74,7 +74,7 @@
     "ecoflow-stream-micro-400": {
       "at_low": false,
       "available": false,
-      "checked_at": "2026-12-16T06:39:14+00:00",
+      "checked_at": "2026-12-16T21:49:58+00:00",
       "compare_at": null,
       "days_tracked": 7,
       "deal": false,
@@ -95,7 +95,7 @@
     "ecoflow-stream-micro-800": {
       "at_low": false,
       "available": false,
-      "checked_at": "2026-12-16T06:39:14+00:00",
+      "checked_at": "2026-12-16T21:49:58+00:00",
       "compare_at": null,
       "days_tracked": 7,
       "deal": false,
@@ -116,7 +116,7 @@
     "ecoflow-stream-ultra": {
       "at_low": false,
       "available": true,
-      "checked_at": "2026-12-16T06:39:14+00:00",
+      "checked_at": "2026-12-16T21:49:58+00:00",
       "compare_at": 1599.0,
       "days_tracked": 7,
       "deal": true,
@@ -137,7 +137,7 @@
     "ecoflow-stream-ultra-800": {
       "at_low": false,
       "available": false,
-      "checked_at": "2026-12-16T06:39:14+00:00",
+      "checked_at": "2026-12-16T21:49:58+00:00",
       "compare_at": null,
       "days_tracked": 7,
       "deal": false,
@@ -158,7 +158,7 @@
     "jackery-homepower-2000-plus-v2-4kwh": {
       "at_low": false,
       "available": true,
-      "checked_at": "2026-12-16T06:39:14+00:00",
+      "checked_at": "2026-12-16T21:49:58+00:00",
       "compare_at": null,
       "days_tracked": 7,
       "deal": false,
@@ -179,7 +179,7 @@
     "jackery-homepower-3600-plus": {
       "at_low": false,
       "available": false,
-      "checked_at": "2026-12-16T06:39:14+00:00",
+      "checked_at": "2026-12-16T21:49:58+00:00",
       "compare_at": null,
       "days_tracked": 7,
       "deal": false,
@@ -198,5 +198,5 @@
       "variant": "HomePower 3600 Plus"
     }
   },
-  "updated": "2026-12-16T06:39:14+00:00"
+  "updated": "2026-12-16T21:49:58+00:00"
 }
