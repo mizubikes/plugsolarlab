@@ -52,7 +52,7 @@ Three phrases show up in listings, and they don't mean the same thing.
 
 **Certified microinverter.** A testing lab (UL Solutions, CSA, Intertek and others can test to UL standards) has listed the inverter. That covers the box that converts DC to AC, not the panels, cables or bracket.
 
-**Certified system.** The whole kit (panels, inverter, cables and mounting) is listed together. This is what the stricter state laws want. pv magazine reported in August 2026 that [Maine, New York and Vermont require the inverter, panels, cables and mounting hardware to all meet UL 3700](https://www.pv-magazine.com/2026/08/19/ensuring-safety-of-plug-in-solar/) or a comparable standard. California's [SB 868](/posts/is-balcony-solar-legal-in-california/) also requires certification of the complete system.
+**Certified system.** The whole kit (panels, inverter, cables and mounting) is listed together. This is what the stricter state laws want. pv magazine reported in August 2026 that [Maine, New York and Vermont require the inverter, panels, cables and mounting hardware to all meet UL 3700](https://www.pv-magazine.com/2026/08/19/ensuring-safety-of-plug-in-solar/) or a comparable standard. Maine's [final rules](https://www.maine.gov/mpuc/regulated-utilities/electricity/plug-in-solar) are looser than that and also accept a kit set up to the state's electrical code. California's [SB 868](/posts/is-balcony-solar-legal-in-california/) also requires certification of the complete system.
 
 ## Which products carry UL 3700 (December 2026)
 

@@ -29,8 +29,10 @@ Rates are EIA's September 2026 residential averages. Maryland was 21.54 cents, N
 | State (city modeled) | EIA rate | 800 W vertical kWh | Vertical $/yr | 800 W 30° tilt kWh | Tilted $/yr | Simple payback, vertical / tilted |
 |---|---|---|---|---|---|---|
 | California (Los Angeles) | 30.86¢ | 791 | $208 | 1,364 | $358 | 7.2 / 4.2 yrs |
+| Maine (Portland) | 31.29¢ | 766 | $204 | 1,088 | $289 | 7.4 / 5.2 yrs |
 | New Hampshire (Manchester) | 29.17¢ | 768 | $190 | 1,046 | $259 | 7.9 / 5.8 yrs |
 | New York (New York City) | 28.42¢ | 665 | $161 | 1,050 | $254 | 9.3 / 5.9 yrs |
+| Connecticut (Hartford) | 27.09¢ | 713 | $164 | 1,034 | $238 | 9.1 / 6.3 yrs |
 | New Jersey (Newark) | 24.64¢ | 707 | $148 | 1,069 | $224 | 10.1 / 6.7 yrs |
 | Maryland (Baltimore) | 21.54¢ | 741 | $136 | 1,136 | $208 | 11.0 / 7.2 yrs |
 | Colorado (Denver) | 17.88¢ | 884 | $134 | 1,312 | $199 | 11.2 / 7.5 yrs |
@@ -49,7 +51,7 @@ Shade is the other big factor. The PVWatts figures assume a clear view of the sk
 
 ## Do you get paid for the power you don't use?
 
-Usually not. Most state laws keep plug-in systems out of net metering, so power that flows to the grid earns nothing. That makes the savings number a self-consumption number.
+Usually not. Most state laws keep plug-in systems out of net metering, so power that flows to the grid earns nothing. In [Connecticut](/posts/is-balcony-solar-legal-in-connecticut/) and [Maryland](/posts/is-balcony-solar-legal-in-maryland/) it can even be added to your bill, depending on the meter. That makes the savings number a self-consumption number.
 
 The good news is that a small kit rarely out-produces a home's daytime baseload. One analysis puts self-consumption for a small kit between 85 and 95 percent. That figure is an assumption, though, not a measurement. An apartment that sits empty from 8 a.m. to 6 p.m. with only a refrigerator running will use less of the output, and the savings drop in proportion. Run the math at 60% self-use to see how sensitive your own case is. A battery can raise the share used, but it adds cost, and the [price tracker](/prices/) shows how battery $/kWh compares with the extra savings.
 

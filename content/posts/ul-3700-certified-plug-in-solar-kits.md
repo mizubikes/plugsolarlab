@@ -63,7 +63,7 @@ The kit itself is four 300 W panels, four 120 V microinverters, stands and a gat
 
 ## Why do Bright Saver, Craftstrom and EcoFlow not make the list?
 
-Bright Saver is the most transparent about it. The nonprofit says its components are individually certified, but Maine and Vermont ask for certification of the assembled system as a single unit, under UL 3700 or a comparable standard. A tracker reports the kit has shipped only to Colorado, Connecticut, Maryland, New Hampshire, New Jersey, Utah and Virginia since November 20, 2026, with California, Maine and Vermont listed as "coming soon" for a new certified kit.
+Bright Saver is the most transparent about it. The nonprofit says its components are individually certified, but that Maine and Vermont ask for certification of the assembled system as a single unit, under UL 3700 or a comparable standard. A tracker reports the kit has shipped only to Colorado, Connecticut, Maryland, New Hampshire, New Jersey, Utah and Virginia since November 20, 2026, with California, Maine and Vermont listed as "coming soon" for a new certified kit.
 
 Craftstrom's product pages call its systems UL 3700 compliant. A review of its site from April found no UL 3700 listing, and the company's homepage describes the standard as building on certifications its components already carry, like UL 1741 for inverters. "Compliant" is a self-declaration; no certifying lab is named.
 
@@ -71,7 +71,7 @@ EcoFlow is a battery-first design, which makes certification harder. The STREAM 
 
 ## Does your state actually require a UL 3700 certified kit?
 
-It depends on the state, and the wording differs. Solar.com notes that Maine, Vermont and New Jersey name UL 3700 or an equivalent, while California and most others require certification by UL or another nationally recognized testing lab. It also reports that California's law calls for the whole kit to be certified as a plug-in system, and that California's Assembly analysis in late August found no market product that met it. New York's bill was [vetoed on December 19](/posts/is-balcony-solar-legal-in-new-york/).
+It depends on the state, and the wording differs. Solar.com notes that Maine, Vermont and New Jersey name UL 3700 or an equivalent, (Maine also accepts other paths, covered in the [Maine guide](/posts/is-balcony-solar-legal-in-maine/)), while California and most others require certification by UL or another nationally recognized testing lab. It also reports that California's law calls for the whole kit to be certified as a plug-in system, and that California's Assembly analysis in late August found no market product that met it. New York's bill was [vetoed on December 19](/posts/is-balcony-solar-legal-in-new-york/).
 
 That last point is the practical risk. A kit built on a certified microinverter is a safer purchase than one without, but it may not satisfy a strict whole-system requirement. Pick your state in the [kit finder](/plug-in-solar-kit-finder/) to compare, and for California specifically, read [Is Balcony Solar Legal in California?](/posts/is-balcony-solar-legal-in-california/).
 

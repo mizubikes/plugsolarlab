@@ -60,13 +60,13 @@
   function verdict(k,s,ok){
     if(!ok) return ['no','No law yet','There\'s no plug-in exemption here. Ask the utility what it requires before connecting any kit.'];
     if(k.watts>s.watts) return ['no','Over the cap','It\'s above the '+s.watts.toLocaleString()+' W limit.'];
-    if(k.cert==='none') return s.cert_scope==='general' ? ['ask','Ask first','No UL 3700 listing was found. The law asks for certification by a recognized lab, so ask the seller for a lab file number.'] : ['no','Not a match','No UL 3700 listing was found, and this state asks for that or an equivalent.'];
+    if(k.cert==='none') return (s.cert_scope==='general'||s.cert_scope==='flex') ? ['ask','Ask first','No UL 3700 listing was found. The law asks for certification by a recognized lab, so ask the seller for a lab file number.'] : ['no','Not a match','No UL 3700 listing was found, and this state asks for that or an equivalent.'];
     if(k.cert==='component'&&s.cert_scope==='system') return ['no','Not a match','Only the inverter is certified. This state wants the whole kit certified.'];
     var extra=(s.code==='ME'&&k.watts>420)?' Above 420 W, Maine also requires a licensed electrician.':'';
     if(k.cert==='system') return k.on_sale ? ['yes','Matches on paper','The whole kit is certified and under the cap.'+extra] : ['wait','Matches, not on sale','The whole kit is certified, but it isn\'t on sale yet.'+extra];
     if(k.ships&&k.ships.indexOf(s.code)<0) return ['no','State not named','The seller doesn\'t name '+s.name+' as a state it serves.'];
     if(!k.on_sale) return ['wait','Sold out','Only the inverter is certified, and it was sold out at the last check.'+extra];
-    return ['ask','Ask first',(s.cert_scope==='ul3700'?'The law asks for a UL 3700 or similar listing.':'The law asks for certification by a recognized lab.')+' Only the inverter is certified, so ask the seller and the utility whether that\'s enough.'+extra];
+    return ['ask','Ask first',(s.cert_scope==='ul3700'||s.cert_scope==='flex'?'The law asks for a UL 3700 or similar listing.':'The law asks for certification by a recognized lab.')+' Only the inverter is certified, so ask the seller and the utility whether that\'s enough.'+extra];
   }
   function show(push){
     var s=S.filter(function(x){return x.code===sel.value})[0]; box.textContent=''; box.hidden=!s;
@@ -76,7 +76,7 @@
       box.appendChild(el('p','',st[2]+(s.note?' '+s.note:'')));
       if(ok){
         var dl=el('dl');
-        [['Watt limit',s.watts.toLocaleString()+' W'],['Certification',{system:'The whole kit',ul3700:'UL 3700 or similar',general:'By a recognized lab'}[s.cert_scope]],['Utility notice',s.notice],['Renters',s.renters],['HOAs',s.hoa]].forEach(function(r){dl.appendChild(el('dt','',r[0]));dl.appendChild(el('dd','',r[1]))});
+        [['Watt limit',s.watts.toLocaleString()+' W'],['Certification',{system:'The whole kit',ul3700:'UL 3700 or similar',flex:'UL 3700, a similar listing, or set up to the state electrical code',general:'By a recognized lab'}[s.cert_scope]],['Utility notice',s.notice],['Renters',s.renters],['HOAs',s.hoa]].forEach(function(r){dl.appendChild(el('dt','',r[0]));dl.appendChild(el('dd','',r[1]))});
         box.appendChild(dl);
       }
       if(s.post){var a=el('a','','Read the '+s.name+' guide'); a.href=s.post; box.appendChild(a);}

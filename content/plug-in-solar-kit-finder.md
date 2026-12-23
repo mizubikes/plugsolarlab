@@ -8,7 +8,7 @@ ShowReadingTime: false
 
 ## How to read the results
 
-**The whole kit or just the inverter?** UL 3700 can cover a complete kit or only the microinverter inside it. California, Maine and Vermont want the complete kit certified. Most other states say the device must be certified by a recognized lab and don't spell out whether an inverter listing is enough. The finder marks those as "Ask first."
+**The whole kit or just the inverter?** UL 3700 can cover a complete kit or only the microinverter inside it. California wants the complete kit certified, and Vermont asks for UL 3700 or an equivalent on the device, which the finder treats the same way. Maine is more flexible and accepts several paths. Most other states say the device must be certified by a recognized lab and don't spell out whether an inverter listing is enough. The finder marks those as "Ask first."
 
 **This is a comparison, not legal advice.** It checks wattage, certification level and the states each seller names. It can't check your wiring, lease or local code. Before paying, ask the seller for the lab file number and confirm that it covers the exact kit.
 

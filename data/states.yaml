@@ -10,7 +10,7 @@
 # Sources: brightsaver.org/state-tracker, canarymedia.com balcony solar tracker, state press releases.
 updated: "2026-12-23"
 # cert_scope (used by the kit finder): system = the whole kit must be certified; general = certified by a
-#   nationally recognized lab, scope not spelled out. renters / hoa / notice: short plain-English rules.
+#   nationally recognized lab, scope not spelled out; flex = several certification paths (Maine). renters / hoa / notice: short plain-English rules.
 states:
   - {code: AL, name: Alabama, status: none}
   - {code: AK, name: Alaska, status: deferred, bill: "HB 257"}
@@ -18,7 +18,7 @@ states:
   - {code: AR, name: Arkansas, status: none}
   - {code: CA, name: California, status: enacted, bill: "SB 868", signed: "2026-09-30", effective: "2027-01-01", watts: 1200, cert_scope: system, post: "/posts/is-balcony-solar-legal-in-california/", note: "The whole kit must be certified as a plug-in system. No approval or fee, but the utility can ask for a simple online registration. Exemption ends Jan 1, 2030 unless extended.", notice: "Utility may require a free online registration form.", renters: "No protection in the law. Get the landlord's OK.", hoa: "No protection in the law."}
   - {code: CO, name: Colorado, status: enacted, bill: "HB26-1007", signed: "2026-05-07", effective: "2026-08-12", watts: 1920, cert_scope: general, note: "Highest wattage cap of any state so far. No utility approval or fees; utilities may require notice. From Jan 1, 2027: unlisted devices over 391 W can't be sold, and HOAs can't unreasonably ban kits.", post: "/posts/is-balcony-solar-legal-in-colorado/", notice: "Utility may ask for notice, not approval.", renters: "Landlords can set reasonable rules.", hoa: "Unreasonable bans are void from Jan 1, 2027."}
-  - {code: CT, name: Connecticut, status: enacted, bill: "HB 5340 (Public Act 26-127)", signed: "2026-06-04", effective: "2026-10-01", watts: 1200, cert_scope: general, note: "One device per meter, certified by a recognized lab. No utility notice needed.", notice: "None required.", renters: "Not addressed in the law.", hoa: "Not addressed in the law."}
+  - {code: CT, name: Connecticut, status: enacted, bill: "HB 5340 (Public Act 26-127)", signed: "2026-06-04", effective: "2026-10-01", watts: 1200, post: "/posts/is-balcony-solar-legal-in-connecticut/", cert_scope: general, note: "One device per meter, meeting UL 1741. Extra power you don't use can be billed as usage unless your meter allows net metering.", notice: "None required.", renters: "Not addressed in the law.", hoa: "Not addressed in the law."}
   - {code: DE, name: Delaware, status: deferred, bill: "SB 270"}
   - {code: FL, name: Florida, status: none}
   - {code: GA, name: Georgia, status: deferred, bill: "HB 1304"}
@@ -30,8 +30,8 @@ states:
   - {code: KS, name: Kansas, status: none}
   - {code: KY, name: Kentucky, status: none}
   - {code: LA, name: Louisiana, status: none}
-  - {code: ME, name: Maine, status: enacted, bill: "LD 1730", signed: "2026-04-06", effective: "2026-07-29", watts: 1200, cert_scope: system, note: "Up to 420 W needs no notice. From 420 to 1,200 W needs a licensed electrician, a dedicated outlet and notice to the utility.", notice: "Required above 420 W, along with a licensed electrician and a dedicated outlet.", renters: "Avoid damage and restore the property on removal.", hoa: "No protection in the law."}
-  - {code: MD, name: Maryland, status: enacted, bill: "HB 1532", signed: "2026-05-12", effective: "2026-07-01", watts: 1200, cert_scope: general, note: "One device per meter, and the utility must get notice before it's installed.", notice: "Required before installing.", renters: "Not addressed in the law.", hoa: "Not addressed in the law."}
+  - {code: ME, name: Maine, status: enacted, bill: "LD 1730", signed: "2026-04-06", effective: "2026-07-29", watts: 1200, cert_scope: flex, post: "/posts/is-balcony-solar-legal-in-maine/", note: "Up to 420 W needs no notice. From 420 to 1,200 W needs a licensed electrician, a dedicated outlet and notice to the utility.", notice: "Above 420 W, within 30 days of installing. Those kits also need a licensed electrician and a dedicated outlet.", renters: "No protection from a landlord's ban. Avoid damage and restore the property on removal.", hoa: "No protection in the law."}
+  - {code: MD, name: Maryland, status: enacted, bill: "HB 1532", signed: "2026-05-12", effective: "2026-07-01", watts: 1200, post: "/posts/is-balcony-solar-legal-in-maryland/", cert_scope: general, note: "One device per meter, and the utility must get notice before it's installed. Some meters add extra power to your bill instead of ignoring it.", notice: "Required before installing.", renters: "Not addressed in the law.", hoa: "Not addressed in the law."}
   - {code: MA, name: Massachusetts, status: active, bill: "H.5175 / S.3166", note: "Both chambers passed versions inside a larger energy bill. A conference committee has until Jan 5, 2027 to agree, or the bill dies."}
   - {code: MI, name: Michigan, status: active, bill: "HB 5764"}
   - {code: MN, name: Minnesota, status: deferred, bill: "SF 4504"}
