@@ -10,4 +10,4 @@ Plug-in solar (also called balcony solar) means a small panel kit with a microin
 
 Here's where every state stands. Laws that are signed but not yet in effect are marked **Signed, starts soon**. Tap a status to filter, or search for your state.
 
-**Before you buy:** a state law doesn't override every rule. Some laws protect renters and HOA members and some don't, and several states still ask you to register the system with your utility. Check the bill text for your state, and check that the kit you're looking at is listed for UL 3700.
+**Before you buy:** a state law doesn't override every rule. Some laws protect renters and HOA members and some don't, and several states still ask you to register the system with your utility. Check the bill text for your state, and use the [kit finder](/plug-in-solar-kit-finder/) to see how today's kits line up with it.

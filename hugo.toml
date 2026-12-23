@@ -108,6 +108,11 @@ pagination.pagerSize = 12
     url = "/plug-in-solar-calculator/"
     weight = 30
   [[menu.main]]
+    identifier = "nav-finder"
+    name = "Kit Finder"
+    url = "/plug-in-solar-kit-finder/"
+    weight = 35
+  [[menu.main]]
     identifier = "nav-search"
     name = "Search"
     url = "/search/"

@@ -61,6 +61,8 @@
       if(s.effective && Date.parse(s.effective)<=now) return '✅ Plug-in solar is legal in '+s.name+' ('+s.bill+').';
       return '🟢 '+s.name+' signed a plug-in solar law ('+s.bill+') that takes effect '+new Date(s.effective+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})+'.';
     }
+    if(s.status==='temporary') return '🟡 '+s.name+' has a temporary plug-in solar law that expires '+new Date(s.expires+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})+'.';
+    if(s.status==='vetoed') return '🔴 '+s.name+' passed a plug-in solar bill, but the governor vetoed it. Check with your utility before plugging in.';
     if(s.status==='awaiting') return '🟡 '+s.name+' passed a plug-in solar bill that is waiting on a signature.';
     if(s.status==='active') return '🔵 '+s.name+' has a plug-in solar bill moving this session.';
     if(s.status==='deferred') return '⚪ '+s.name+' introduced a plug-in solar bill that is expected back in 2027.';

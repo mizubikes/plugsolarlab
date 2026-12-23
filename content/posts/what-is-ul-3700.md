@@ -1,6 +1,7 @@
 ---
 title: "What Is UL 3700? The Plug-In Solar Certification, Explained"
 date: 2026-12-09
+lastmod: 2026-12-23
 description: "UL 3700 is the safety standard most plug-in solar laws point to. What it tests, compliant vs. certified, and which kits actually carry it as of December 2026."
 slug: what-is-ul-3700
 categories: ["guides"]
@@ -57,13 +58,14 @@ Three phrases show up in listings, and they don't mean the same thing.
 
 | Product | Type | Claim | Source | Price seen |
 |---|---|---|---|---|
-| Mango Power S PIPV 1200W Kit | Complete system: four 300 W panels + four microinverters | Certified by Intertek, announced Sept. 18, 2026 | [Mango Power](https://now.solar/2026/09/18/mango-power-s-plug-in-solar-system-receives-ul-3700-certification-solarbytes/) | [$2,399](https://www.mangopower.com/products/mango-power-s-pipv-1200w-kit) |
+| Hoymiles HiFlow Pro System | Complete system: panel, microinverter, cord, GFCI and circuit control | CSA Group, announced Dec. 16, 2026 | [Hoymiles release](https://technode.global/prnasia/hoymiles-achieves-first-ul-3700-system-level-certification-for-plug-in-solar-in-the-us/) | Not on sale yet |
+| Mango Power S PIPV 1200W Kit | Kit with four 300 W panels + four microinverters | Announced as certified Sept. 18, 2026, but a [Dec. 19 directory check](https://stationarena.com/news/plug-in-solar-kits-ul-3700) found only the microinverters listed at Intertek | [Mango Power](https://now.solar/2026/09/18/mango-power-s-plug-in-solar-system-receives-ul-3700-certification-solarbytes/) | [$2,399](https://www.mangopower.com/products/mango-power-s-pipv-1200w-kit) |
 | APsystems EZ1 (EZ1-LV) | Microinverter, 900 VA, two panels | "CSA Certified to UL 3700," announced July 15, 2026 | [APsystems](https://usa.apsystems.com/ez1-consumers/) | [$325, inverter only](https://usa.apsystems.com/product/ez1-microinverter/) |
-| Hoymiles HiFlow Pro | Microinverter, 360 W | Launched as "UL 3700-compliant," July 15, 2026 | [Hoymiles](https://www.hoymiles.com/us/product-release/hoymiles-introduces-hiflow-pro-the-first-ul-3700-compliant-plug-in-microinverter-in-the-us-to-boost-diy-solar.html) | [$499 (180 W kit), $700 (360 W kit)](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul-certified/) |
+| Hoymiles HiFlow Pro | Microinverter, 360 W | Launched as "UL 3700-compliant" in July 2026, since listed by CSA | [Hoymiles](https://www.hoymiles.com/us/product-release/hoymiles-introduces-hiflow-pro-the-first-ul-3700-compliant-plug-in-microinverter-in-the-us-to-boost-diy-solar.html) | [$499 (180 W kit), $700 (360 W kit)](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul-certified/) |
 
 What isn't on the list matters too. EcoFlow's STREAM line, the most widely sold plug-in system in the U.S., is listed to UL 1741 and IEEE 1547, with UL 3700 reported as in progress by [sites tracking certifications](https://plugshine.com/guides/best-plug-in-solar-kits) as of October 2026. Anker SOLIX, Jackery and Bluetti batteries are home batteries, not plug-in PV systems, and fall under other standards (UL 9540 or UL 2743, depending on design).
 
-Prices above are what each seller listed when checked on December 9, 2026. Live prices for EcoFlow, Bluetti and Jackery are on the [price tracker](/prices/).
+Prices above are what each seller listed when checked on December 9, 2026. Certification status was rechecked on December 23, 2026. Live prices for EcoFlow, Bluetti and Jackery are on the [price tracker](/prices/).
 
 ## How to check a kit before buying
 
@@ -78,4 +80,4 @@ Certification doesn't change the energy math. Scaling PlugSolarLab's PVWatts run
 
 ## Bottom line
 
-UL 3700 is the line between "legal to plug in" and "technically a code violation" in most states with a plug-in solar law. As of December 2026, the certified shelf is short: one complete system (Mango Power S), one CSA-listed microinverter (APsystems EZ1), and one microinverter launched as compliant (Hoymiles HiFlow Pro). More certifications are expected in 2027 as labs work through the backlog. This page will be updated as listings change.
+UL 3700 is the line between "legal to plug in" and "technically a code violation" in most states with a plug-in solar law. As of December 2026, the certified shelf is short: one complete system (Hoymiles HiFlow Pro System, not on sale yet), plus certified microinverters from Hoymiles, APsystems, Mango Power and EcoFlow. The [kit finder](/plug-in-solar-kit-finder/) shows how each one lines up with your state. More certifications are expected in 2027 as labs work through the backlog. This page will be updated as listings change.

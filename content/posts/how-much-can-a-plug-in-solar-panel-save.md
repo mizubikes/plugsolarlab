@@ -1,6 +1,7 @@
 ---
 title: "How Much Can a Plug-In Solar Panel Save? State Data"
 date: 2026-12-09
+lastmod: 2026-12-23
 description: "How much can a plug-in solar panel save? State-by-state PVWatts output, EIA rates and payback math for an 800 W kit, vertical or tilted."
 slug: how-much-can-a-plug-in-solar-panel-save
 categories: ["guides"]
@@ -28,10 +29,12 @@ Rates are EIA's September 2026 residential averages. Maryland was 21.54 cents, N
 | State (city modeled) | EIA rate | 800 W vertical kWh | Vertical $/yr | 800 W 30° tilt kWh | Tilted $/yr | Simple payback, vertical / tilted |
 |---|---|---|---|---|---|---|
 | California (Los Angeles) | 30.86¢ | 791 | $208 | 1,364 | $358 | 7.2 / 4.2 yrs |
+| New Hampshire (Manchester) | 29.17¢ | 768 | $190 | 1,046 | $259 | 7.9 / 5.8 yrs |
 | New York (New York City) | 28.42¢ | 665 | $161 | 1,050 | $254 | 9.3 / 5.9 yrs |
 | New Jersey (Newark) | 24.64¢ | 707 | $148 | 1,069 | $224 | 10.1 / 6.7 yrs |
 | Maryland (Baltimore) | 21.54¢ | 741 | $136 | 1,136 | $208 | 11.0 / 7.2 yrs |
 | Colorado (Denver) | 17.88¢ | 884 | $134 | 1,312 | $199 | 11.2 / 7.5 yrs |
+| Virginia (Richmond) | 17.74¢ | 707 | $107 | 1,107 | $167 | 14.1 / 9.0 yrs |
 | Utah (Salt Lake City) | 13.41¢ | 796 | $91 | 1,217 | $139 | 16.5 / 10.8 yrs |
 
 Each row models one city, not the whole state. Rates are also statewide averages, and your own bill may differ. The payback calculator at [/plug-in-solar-calculator/](/plug-in-solar-calculator/) lets you enter your own rate, kit price and self-use share.
@@ -46,7 +49,7 @@ Shade is the other big factor. The PVWatts figures assume a clear view of the sk
 
 ## Do you get paid for the power you don't use?
 
-Usually not. One reading of New York's pending bill says it exempts these devices from utility oversight, and plug-in systems usually aren't paid for power that flows to the grid. That makes the savings number a self-consumption number.
+Usually not. Most state laws keep plug-in systems out of net metering, so power that flows to the grid earns nothing. That makes the savings number a self-consumption number.
 
 The good news is that a small kit rarely out-produces a home's daytime baseload. One analysis puts self-consumption for a small kit between 85 and 95 percent. That figure is an assumption, though, not a measurement. An apartment that sits empty from 8 a.m. to 6 p.m. with only a refrigerator running will use less of the output, and the savings drop in proportion. Run the math at 60% self-use to see how sensitive your own case is. A battery can raise the share used, but it adds cost, and the [price tracker](/prices/) shows how battery $/kWh compares with the extra savings.
 
@@ -64,7 +67,9 @@ The savings only matter if you can plug in without a fight. Per one guide, ten s
 
 California's SB 868 was signed on September 30, 2026, and takes effect on January 1, 2027. The [California explainer](/posts/is-balcony-solar-legal-in-california/) covers the details. New Jersey's law was signed September 1, 2026, and takes effect March 1, 2027.
 
-New York is still pending. Gov. Hochul has until Dec. 19 to sign or veto the SUNNY Act, and if she does neither it becomes law. The New York row above is a modeled projection, not a legal green light.
+Virginia and New Hampshire also start on January 1, 2027. The [Virginia](/posts/is-balcony-solar-legal-in-virginia/) and [New Hampshire](/posts/is-balcony-solar-legal-in-new-hampshire/) guides cover the notice form and the open building-code question.
+
+New York is a no for now. Gov. Hochul vetoed the SUNNY Act on December 19, 2026, so the New York row above shows what a kit could save, not what's allowed. The [New York guide](/posts/is-balcony-solar-legal-in-new-york/) explains what happens next.
 
 ## When is a plug-in solar kit not worth buying?
 
@@ -86,5 +91,5 @@ If the numbers for your balcony and rate come out at 10 years or more, the money
 - [EIA Electric Power Monthly, Table 5.6.A (average price by state, September 2026)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
 - [Solar.com: 2026 plug-in solar guide and state law status](https://www.solar.com/learn/guide-to-balcony-plug-in-solar/)
 - [PlugAndSun: US plug-in solar kit price comparison](https://plugandsun.com/blog/best-plug-in-solar-panels-comparison)
-- [Canary Media: New York governor and the balcony solar bill](https://www.canarymedia.com/articles/balcony-solar/new-york-governor-balcony-solar-bill)
+- [Electrek: New York vetoes plug-in solar](https://electrek.co/2026/12/21/10-states-have-adopted-plug-in-solar-new-york-just-said-no/)
 - [pv magazine USA: New York legislature passes SUNNY Act](https://pv-magazine-usa.com/2026/06/01/new-york-legislature-passes-sunny-act-plug-in-solar-legislation/)

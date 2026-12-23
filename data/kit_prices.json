@@ -30,25 +30,9 @@
       "source": "link-only"
     },
     "ecoflow-delta-3-plus": {
-      "at_low": false,
-      "available": true,
-      "checked_at": "2026-12-22T19:57:10+00:00",
-      "compare_at": 1598.0,
-      "days_tracked": 13,
-      "deal": true,
-      "high_30": 1159.0,
-      "high_90": 1159.0,
       "id": "ecoflow-delta-3-plus",
-      "low_30": 719.0,
-      "low_90": 719.0,
-      "median_30": 719.0,
-      "median_90": 719.0,
-      "per_kwh": 1132.0,
-      "price": 1159.0,
       "source": "store",
-      "stale": false,
-      "store_url": "https://us.ecoflow.com/products/delta-3-plus-portable-power-station?variant=55746749595721",
-      "variant": "(Member's Only) 2 x DELTA 3 Plus"
+      "store_url": "https://us.ecoflow.com/products/delta-3-plus-portable-power-station"
     },
     "ecoflow-stream-micro-1600": {
       "at_low": false,

@@ -79,7 +79,7 @@ items:
     group: batteries
     wh: 1024
     note: "Portable power station; pairs with plug-in panels through its solar input, not the wall outlet."
-    store: {base: "https://us.ecoflow.com", handle: "delta-3-plus-portable-power-station", match: ["DELTA 3 Plus"], exclude: ["+"]}
+    store: {base: "https://us.ecoflow.com", handle: "delta-3-plus-portable-power-station", match: ["DELTA 3 Plus"], exclude: ["+", "2 x", "2 ×"]}
 
   - id: bluetti-premium-100-v2
     brand: BLUETTI

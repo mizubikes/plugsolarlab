@@ -20,6 +20,7 @@
     <div class="hx-cta">
       <a class="hx-btn hx-btn-main" href="/plug-in-solar-calculator/">What would it save you?</a>
       <a class="hx-btn" href="/plug-in-solar-laws-by-state/">Is it legal in your state?</a>
+      <a class="hx-btn" href="/plug-in-solar-kit-finder/">Which kits qualify?</a>
     </div>
     <ul class="hx-chips">
       <li>For renters &amp; balconies</li>
@@ -34,7 +35,7 @@
 <section class="hx-stats" aria-label="Key numbers">
   <a class="hx-stat" href="/plug-in-solar-laws-by-state/">
     <span class="hx-num">{{ $enacted }}{{ with $awaiting }} <em>+{{ . }}</em>{{ end }}</span>
-    <span class="hx-label">states have signed plug-in solar laws{{ with $awaiting }}, and {{ . }} more {{ cond (eq . 1) "is" "are" }} waiting on a governor{{ end }}.</span>
+    <span class="hx-label">states have signed plug-in solar laws{{ with $awaiting }}, and {{ . }} more {{ cond (eq . 1) "is" "are" }} waiting on a signature{{ end }}{{ with where $states "status" "temporary" }}, and D.C. has a temporary one{{ end }}.</span>
   </a>
   {{- /* Lowest in-stock solar kit $/W; when every tracked kit is sold out, lowest battery $/kWh */}}
   {{- if $perw }}
@@ -50,7 +51,7 @@
   {{- end }}
   <a class="hx-stat" href="/posts/what-is-ul-3700/">
     <span class="hx-num">UL <em>3700</em></span>
-    <span class="hx-label">the safety certification most new state laws require. Only a few kits have it so far.</span>
+    <span class="hx-label">the safety certification most new state laws require. One complete kit has it so far, and it isn't on sale yet.</span>
   </a>
 </section>
 {{- partial "home_deals.html" . -}}

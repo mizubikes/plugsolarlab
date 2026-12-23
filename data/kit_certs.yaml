@@ -1,0 +1,15 @@
+# Certification status of plug-in solar kits, used by the kit finder (layouts/_default/kit-finder.html).
+#   cert: system    = a recognized lab lists the whole kit to UL 3700
+#         component = only the microinverter is listed
+#         none      = no UL 3700 listing found
+#   ships: state codes the seller names (leave out if the seller names none)
+#   on_sale: true | false
+# Main source: Station Arena's read of the CSA and Intertek directories, December 19, 2026.
+updated: "2026-12-23"
+kits:
+  - {id: hoymiles-system, name: "Hoymiles HiFlow Pro System", watts: 360, watts_label: "360 W per inverter", cert: system, lab: "CSA Group", on_sale: false, price: "Not on sale yet", link: "https://technode.global/prnasia/hoymiles-achieves-first-ul-3700-system-level-certification-for-plug-in-solar-in-the-us/", note: "First complete kit with a UL 3700 listing. Needs a special outlet that isn't part of the listing, plus a circuit-control device if there's no dedicated circuit."}
+  - {id: brightsaver-360, name: "Bright Saver 360 W kit", watts: 360, watts_label: "360 W", cert: component, lab: "CSA Group (Hoymiles inverter)", on_sale: true, price: "$599, or $432 for members", ships: [CO, CT, MD, NH, NJ, UT, VA], link: "https://www.brightsaver.org/", note: "Sold by a nonprofit. A certified whole kit is targeted for early 2027."}
+  - {id: apsystems-ez1-lv, name: "APsystems EZ1-LV (inverter only)", watts: 900, watts_label: "900 W", cert: component, lab: "CSA Group", on_sale: true, price: "$325 without panels", link: "https://usa.apsystems.com/product/ez1-microinverter/", note: "Bring your own panels. Listed for a dedicated circuit with a matching locking outlet."}
+  - {id: mango-power-s, name: "Mango Power S 1200W", watts: 1200, watts_label: "1,200 W", cert: component, lab: "Intertek", on_sale: true, price: "$2,399", ships: [UT], link: "https://www.mangopower.com/products/mango-power-s-pipv-1200w-kit", note: "Announced as UL 3700 certified, but only the microinverters were found in Intertek's directory."}
+  - {id: ecoflow-stream-micro, name: "EcoFlow STREAM Microinverter", watts: 1200, watts_label: "1,200 W", cert: component, lab: "Intertek", on_sale: false, price: "$369 without panels, sold out", ships: [UT], link: "https://us.ecoflow.com/products/stream-microinverter", note: "EcoFlow's page names four states in one place and only Utah in its footnotes."}
+  - {id: craftstrom-ecoline, name: "CraftStrom Eco-Line 1,200 W", watts: 1200, watts_label: "1,200 W", cert: none, on_sale: true, price: "$2,250", link: "https://www.amazon.com/s?k=CraftStrom+800W+plug+in+solar+kit&tag=mizubikes-web-20", note: "Uses a meter to avoid sending power to the grid. No UL 3700 listing found."}

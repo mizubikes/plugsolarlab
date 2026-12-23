@@ -1,0 +1,96 @@
+{{- define "main" }}
+{{- $s := hugo.Data.states -}}
+{{- $k := hugo.Data.kit_certs -}}
+<article class="post-single">
+  <header class="post-header">
+    {{ partial "breadcrumbs.html" . }}
+    <h1 class="post-title">{{ .Title }}</h1>
+    {{- with .Description }}<div class="post-description">{{ . }}</div>{{ end }}
+    <div class="post-meta">Last checked {{ time.Format "January 2, 2006" $k.updated }}</div>
+  </header>
+
+  <div class="kf-pick">
+    <label for="kf-state">Your state</label>
+    <select id="kf-state">
+      <option value="">Choose a state</option>
+      {{- range sort $s.states "name" }}
+      <option value="{{ .code }}">{{ .name }}</option>
+      {{- end }}
+    </select>
+  </div>
+
+  <div id="kf-rules" class="kf-rules" aria-live="polite" hidden></div>
+
+  <h2 class="kf-h">The kits</h2>
+  <div class="kf-list">
+  {{- range $k.kits }}
+    <div class="kf-kit" data-id="{{ .id }}">
+      <div class="kf-top">
+        <strong>{{ .name }}</strong>
+        <span class="kf-v" hidden></span>
+      </div>
+      <div class="kf-facts">
+        <span>{{ .watts_label }}</span>
+        <span>{{ .price }}</span>
+        <span>{{ if eq .cert "system" }}Whole kit certified ({{ .lab }}){{ else if eq .cert "component" }}Inverter only: {{ .lab }}{{ else }}No UL 3700 listing found{{ end }}</span>
+      </div>
+      <p class="kf-why" hidden></p>
+      <p class="kf-note">{{ .note }} <a href="{{ .link }}" rel="{{ if in .link "amazon." }}sponsored {{ end }}nofollow noopener" target="_blank">See details</a></p>
+    </div>
+  {{- end }}
+  </div>
+
+  <div class="post-content">{{ .Content }}</div>
+  <p class="kp-foot">Some links are affiliate links; see the <a href="/affiliate-disclosure/">disclosure</a>.</p>
+</article>
+<script>
+(function(){
+  var S={{ $s.states | jsonify | safeJS }}, K={{ $k.kits | jsonify | safeJS }};
+  var sel=document.getElementById('kf-state'), box=document.getElementById('kf-rules');
+  function el(t,c,x){var e=document.createElement(t); if(c)e.className=c; if(x)e.textContent=x; return e;}
+  function d(x){return new Date(x+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}
+  function local(){var n=new Date();return n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2)}
+  function status(s){
+    var t=local();
+    if(s.status==='enacted') return s.effective<=t ? ['legal','Legal now','In effect since '+d(s.effective)+'.'] : ['signed','Starts soon','The law takes effect '+d(s.effective)+'.'];
+    if(s.status==='temporary') return s.expires>=t ? ['temporary','Temporary law','In effect until '+d(s.expires)+'.'] : ['none','Expired','The temporary law expired '+d(s.expires)+'.'];
+    var m={vetoed:['vetoed','Vetoed','The bill passed, but the governor vetoed it.'],awaiting:['awaiting','Awaiting signature','The bill passed and is waiting on a signature.'],active:['active','Bill in progress','No law yet. A bill is in progress.'],deferred:['deferred','No law yet','A 2026 bill stalled. A new one may come in 2027.']};
+    return m[s.status]||['none','No law yet','No plug-in solar bill found.'];
+  }
+  function verdict(k,s,ok){
+    if(!ok) return ['no','No law yet','There\'s no plug-in exemption here. Ask the utility what it requires before connecting any kit.'];
+    if(k.watts>s.watts) return ['no','Over the cap','It\'s above the '+s.watts.toLocaleString()+' W limit.'];
+    if(k.cert==='none') return s.cert_scope==='general' ? ['ask','Ask first','No UL 3700 listing was found. The law asks for certification by a recognized lab, so ask the seller for a lab file number.'] : ['no','Not a match','No UL 3700 listing was found, and this state asks for that or an equivalent.'];
+    if(k.cert==='component'&&s.cert_scope==='system') return ['no','Not a match','Only the inverter is certified. This state wants the whole kit certified.'];
+    var extra=(s.code==='ME'&&k.watts>420)?' Above 420 W, Maine also requires a licensed electrician.':'';
+    if(k.cert==='system') return k.on_sale ? ['yes','Matches on paper','The whole kit is certified and under the cap.'+extra] : ['wait','Matches, not on sale','The whole kit is certified, but it isn\'t on sale yet.'+extra];
+    if(k.ships&&k.ships.indexOf(s.code)<0) return ['no','State not named','The seller doesn\'t name '+s.name+' as a state it serves.'];
+    if(!k.on_sale) return ['wait','Sold out','Only the inverter is certified, and it was sold out at the last check.'+extra];
+    return ['ask','Ask first',(s.cert_scope==='ul3700'?'The law asks for a UL 3700 or similar listing.':'The law asks for certification by a recognized lab.')+' Only the inverter is certified, so ask the seller and the utility whether that\'s enough.'+extra];
+  }
+  function show(push){
+    var s=S.filter(function(x){return x.code===sel.value})[0]; box.textContent=''; box.hidden=!s;
+    var st=s&&status(s), ok=s&&!!s.watts&&(s.status==='enacted'||(s.status==='temporary'&&s.expires>=local()));
+    if(s){
+      var h=el('div','kf-head'); h.appendChild(el('strong','',s.name)); h.appendChild(el('span','ms-law-badge ms-st-'+st[0],st[1])); box.appendChild(h);
+      box.appendChild(el('p','',st[2]+(s.note?' '+s.note:'')));
+      if(ok){
+        var dl=el('dl');
+        [['Watt limit',s.watts.toLocaleString()+' W'],['Certification',{system:'The whole kit',ul3700:'UL 3700 or similar',general:'By a recognized lab'}[s.cert_scope]],['Utility notice',s.notice],['Renters',s.renters],['HOAs',s.hoa]].forEach(function(r){dl.appendChild(el('dt','',r[0]));dl.appendChild(el('dd','',r[1]))});
+        box.appendChild(dl);
+      }
+      if(s.post){var a=el('a','','Read the '+s.name+' guide'); a.href=s.post; box.appendChild(a);}
+    }
+    K.forEach(function(k){
+      var c=document.querySelector('.kf-kit[data-id="'+k.id+'"]'), v=c.querySelector('.kf-v'), w=c.querySelector('.kf-why');
+      v.hidden=w.hidden=!s; if(!s) return;
+      var r=verdict(k,s,ok); v.className='kf-v kf-'+r[0]; v.textContent=r[1]; w.textContent=r[2];
+    });
+    if(push) try{history.replaceState(null,'',s?'?state='+s.code:location.pathname)}catch(_){}
+  }
+  sel.addEventListener('change',function(){show(true)});
+  try{var q=(new URLSearchParams(location.search).get('state')||'').toUpperCase(); if(/^[A-Z]{2}$/.test(q)) sel.value=q;}catch(_){}
+  show(false);
+})();
+</script>
+{{- end }}
