@@ -1,9 +1,11 @@
 name: Auto-draft post
 
 on:
-  schedule:
-    # Sun, Mon, Wed, Fri at 15:47 UTC (7:47am PST / 8:47am PDT)
-    - cron: "47 15 * * 0,1,3,5"
+  # Scheduled runs turned off Dec 31, 2026 at Jared's request, after Google traffic
+  # drops on mizumakes and mizubikes. Manual runs still work. To resume, restore:
+  # schedule:
+  #   # Sun, Mon, Wed, Fri at 15:47 UTC (7:47am PST / 8:47am PDT)
+  #   - cron: "47 15 * * 0,1,3,5"
   workflow_dispatch:
 
 permissions:
